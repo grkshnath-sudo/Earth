@@ -1,27 +1,17 @@
-from .bridge import (
-    check_backup_gate,
-    forward_decision_from_earth_main,
-    read_brhmaa_outbox,
-    send_khushi_alert,
-)
-from .guard_router import (
+from Bhairav.guard_router import (
     backup_status,
-    find_backup_dir,
+    enforce_scope,
+    fail_file_stop_and_alert,
     hook_register_for_workers,
-    hook_worker_command,
+    init_first_run_acl,
+    khushi_alert,
     mark_normal,
+    request_initial_project_backup,
+    restore_from_backup_approved_by_earth,
     route_event,
+    send_retry_to_brhmaa_approved_by_earth,
+    take_project_backup_approved_by_earth,
 )
 
-__all__ = [
-    "backup_status",
-    "check_backup_gate",
-    "find_backup_dir",
-    "forward_decision_from_earth_main",
-    "hook_register_for_workers",
-    "hook_worker_command",
-    "mark_normal",
-    "read_brhmaa_outbox",
-    "route_event",
-    "send_khushi_alert",
-]
+def hook_worker_command(action: str, emergency: bool = False) -> dict:
+    return route_event("Bhairav", "workers", "worker_cmd", {"action": action, "emergency": emergency})

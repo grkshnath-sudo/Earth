@@ -1,0 +1,75 @@
+{
+  "locked_on_first_run": true,
+  "actors": {
+    "Sunil": {
+      "read": [
+        "*"
+      ],
+      "write": [
+        "*"
+      ]
+    },
+    "Bhairav": {
+      "read": [
+        "*"
+      ],
+      "write": [
+        "*"
+      ]
+    },
+    "Earth": {
+      "read": [
+        "*"
+      ],
+      "write": [
+        "earth_memory.json",
+        "chat_history.jsonl",
+        "earth_inventory.json",
+        "owner_digest.json",
+        "TOKEN_ALERT.txt"
+      ]
+    },
+    "Brhmaa": {
+      "read": [
+        "Brhmaa/",
+        "Bhairav/",
+        "Praneel/",
+        "Sync_Vault/"
+      ],
+      "write": [
+        "Brhmaa/"
+      ]
+    },
+    "Praneel": {
+      "read": [
+        "Sunil_Owner/",
+        "Praneel/",
+        "Bhairav/"
+      ],
+      "write": [
+        "Praneel/"
+      ]
+    },
+    "Bhutnath": {
+      "read": [
+        "Bhutnath/",
+        "Bhairav/"
+      ],
+      "write": [
+        "Bhutnath/"
+      ]
+    },
+    "Sync_Vault": {
+      "read": [
+        "Sync_Vault/",
+        "Bhairav/",
+        ".sync_state/"
+      ],
+      "write": [
+        "Sync_Vault/",
+        ".sync_state/"
+      ]
+    }
+  },
+  "locked_at": 1797886856
+}

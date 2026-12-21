@@ -8,13 +8,20 @@ if str(ROOT) not in sys.path:
 
 from Bhutnath.gateway import ask
 from Bhutnath.token_manager import load_env
+try:
+    from Bhairav.guard_router import enforce_scope, init_first_run_acl
+except Exception:
+    enforce_scope = None
+    init_first_run_acl = None
 
 OWNER_DIR = ROOT / "Sunil_Owner"
 MEM_FILE = ROOT / "earth_memory.json"
 CHAT_LOG = ROOT / "chat_history.jsonl"
 INV_FILE = ROOT / "earth_inventory.json"
-ROSTER_FILE = ROOT / "earth_roster.json"
 ALERT_FILE = ROOT / "TOKEN_ALERT.txt"
+BHAIRAV_DIR = ROOT / "Bhairav"
+BRHMAA_DIR = ROOT / "Brhmaa"
+BACKUP_DIR = ROOT / "bhairav_backup"
 
 OWNER_6_FILES = [
     "Sunil_profile.json",
@@ -25,12 +32,11 @@ OWNER_6_FILES = [
     "Vision_and_Philosophy.json",
 ]
 
-SKIP_DIRS = {"__pycache__", ".git", ".backups", ".run_logs", "node_modules"}
+SKIP_DIRS = {"__pycache__", ".git", ".backups", ".run_logs", "bhairav_backup", "node_modules"}
 
 ROSTER_BRIEF = (
-    "Earth: main persona/command; Postman: Telegram bridge; "
-    "Bhutnath: LLM gateway/fallback; Bhairav: guard/alerts; "
-    "Brhmaa: builder/scanner/proposals; Sync_Vault: git/cloud backup."
+    "Earth: owner/persona; Bhairav: ruler/guard/backup-gate; "
+    "Brhmaa: sandbox study/proposals (no Earth edits); Bhutnath: LLM fallback."
 )
 
 def _load(p: Path, default):
@@ -42,6 +48,14 @@ def _load(p: Path, default):
         return default
 
 def _save(p: Path, data):
+    if enforce_scope is not None:
+        try:
+            rel = str(p.resolve().relative_to(ROOT))
+            chk = enforce_scope('Earth', rel, 'write')
+            if not chk.get('allowed'):
+                return
+        except Exception:
+            pass
     p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 def _append_chat_log(user_txt: str, reply_txt: str):
@@ -75,8 +89,17 @@ def _owner_digest() -> str:
         fp = OWNER_DIR / name
         if fp.exists():
             txt = re.sub(r"\s+", " ", fp.read_text(encoding="utf-8", errors="ignore")).strip()
-            parts.append(f"{fp.stem}:{txt[:140]}")
-    return " | ".join(parts)[:750]
+            parts.append(f"{fp.stem}:{txt[:110]}")
+    return " | ".join(parts)[:620]
+
+def _bhairav_state() -> str:
+    has_bak = BACKUP_DIR.exists() and BACKUP_DIR.is_dir()
+    snaps = sorted([p.name for p in BACKUP_DIR.iterdir() if p.is_dir()]) if has_bak else []
+    alerts = _load(BHAIRAV_DIR / "memory_alerts.json", [])
+    pending_fail = alerts[-1] if isinstance(alerts, list) and alerts else None
+    q = _load(BRHMAA_DIR / "approvals_queue.json", {})
+    p_cnt = len(q.get("pending", [])) if isinstance(q, dict) else 0
+    return f"bak={has_bak}({len(snaps)}),brhmaa_pending={p_cnt},fail_alert={bool(pending_fail)}"
 
 def _needs_weather(low: str) -> bool:
     return any(k in low for k in ("mausam", "mosam", "weather", "barish", "garmi", "thand", "temp", "temperature"))
@@ -92,25 +115,21 @@ def _extract_city(low: str, default_city: str) -> str:
 def _fetch_weather(city: str) -> str:
     try:
         geo_url = "https://geocoding-api.open-meteo.com/v1/search?" + urllib.parse.urlencode({"name": city, "count": 1})
-        geo = json.loads(urllib.request.urlopen(geo_url, timeout=8).read().decode("utf-8"))
-        res = (geo.get("results") or [])
+        geo = json.loads(urllib.request.urlopen(geo_url, timeout=7).read().decode("utf-8"))
+        res = geo.get("results") or []
         if not res:
             return ""
         lat, lon = res[0]["latitude"], res[0]["longitude"]
         place = res[0].get("name", city)
-        w_url = (
-            "https://api.open-meteo.com/v1/forecast?"
-            + urllib.parse.urlencode({
-                "latitude": lat,
-                "longitude": lon,
-                "current": "temperature_2m,apparent_temperature,precipitation,wind_speed_10m",
-                "timezone": "Asia/Kolkata",
-            })
-        )
-        w = json.loads(urllib.request.urlopen(w_url, timeout=8).read().decode("utf-8")).get("current", {})
+        w_url = "https://api.open-meteo.com/v1/forecast?" + urllib.parse.urlencode({
+            "latitude": lat, "longitude": lon,
+            "current": "temperature_2m,apparent_temperature,precipitation,wind_speed_10m",
+            "timezone": "Asia/Kolkata",
+        })
+        w = json.loads(urllib.request.urlopen(w_url, timeout=7).read().decode("utf-8")).get("current", {})
         if not w:
             return ""
-        return f"Weather({place}): {w.get('temperature_2m')}C (feels {w.get('apparent_temperature')}C), rain={w.get('precipitation')}mm, wind={w.get('wind_speed_10m')}km/h"
+        return f"{place}: {w.get('temperature_2m')}C (feels {w.get('apparent_temperature')}C), wind {w.get('wind_speed_10m')}km/h"
     except Exception:
         return ""
 
@@ -128,13 +147,9 @@ def _google_news_rss(query: str) -> str:
         q = urllib.parse.quote(f"{query} India")
         url = f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        xml_data = urllib.request.urlopen(req, timeout=9).read()
-        root = ET.fromstring(xml_data)
-        items = []
-        for item in root.findall(".//item")[:3]:
-            title = (item.findtext("title") or "").strip()
-            if title:
-                items.append(title)
+        root = ET.fromstring(urllib.request.urlopen(req, timeout=8).read())
+        items = [(it.findtext("title") or "").strip() for it in root.findall(".//item")[:3]]
+        items = [x for x in items if x]
         return "News: " + " | ".join(items) if items else ""
     except Exception:
         return ""
@@ -146,13 +161,13 @@ def _web_search(query: str, env: dict) -> str:
     tavily_key = env.get("TAVILY_API_KEY", "").strip()
     if tavily_key:
         try:
-            body = json.dumps({"api_key": tavily_key, "query": q, "max_results": 3}).encode("utf-8")
+            body = json.dumps({"api_key": tavily_key, "query": q, "max_results": 2}).encode("utf-8")
             req = urllib.request.Request("https://api.tavily.com/search", data=body, headers={"Content-Type": "application/json"}, method="POST")
-            with urllib.request.urlopen(req, timeout=9) as r:
+            with urllib.request.urlopen(req, timeout=8) as r:
                 data = json.loads(r.read().decode("utf-8"))
             snips = [x.get("content", "").strip() for x in data.get("results", []) if x.get("content")]
             if snips:
-                return "Tavily: " + " / ".join(s[:140] for s in snips[:2])
+                return "Web: " + " / ".join(s[:120] for s in snips[:2])
         except Exception:
             pass
     rss = _google_news_rss(q)
@@ -160,40 +175,50 @@ def _web_search(query: str, env: dict) -> str:
         return rss
     try:
         url = "https://api.duckduckgo.com/?" + urllib.parse.urlencode({"q": q, "format": "json", "no_html": 1, "skip_disambig": 1})
-        with urllib.request.urlopen(url, timeout=7) as r:
+        with urllib.request.urlopen(url, timeout=6) as r:
             data = json.loads(r.read().decode("utf-8"))
-        parts = []
         if data.get("AbstractText"):
-            parts.append(data["AbstractText"][:200])
-        for t in data.get("RelatedTopics", [])[:2]:
-            if isinstance(t, dict) and t.get("Text"):
-                parts.append(t["Text"][:110])
-        if parts:
-            return "DDG: " + " / ".join(parts)
+            return "Info: " + data["AbstractText"][:180]
     except Exception:
         pass
     return ""
 
-
-def _jarvis_next_step(low: str, inv: dict) -> str:
-    if any(k in low for k in ("error", "fail", "bug", "fix", "token", "alert", "403", "404")):
-        return "Next: `~/Earth/TOKEN_ALERT.txt` aur `~/Earth/postman.log` ki aakhiri 15 lines check karein."
-    if any(k in low for k in ("brhmaa", "brahma", "bhairav", "sync", "backup", "status", "aage", "step", "plan")):
-        return f"Next: {inv.get('file_count',0)} files synced hain; ab pending approvals ya live test run karein."
-    return ""
+def _anti_fake_execution(reply: str, low: str, state: str) -> str:
+    fake_pats = (
+        r"background mein (?:execution|kaam) (?:finish|poora|chal)",
+        r"execute kar (?:rahi|raha) hoon",
+        r"complete karke (?:turant|abhi) laati",
+        r"saare steps execute",
+    )
+    if any(re.search(p, reply, re.I) for p in fake_pats) or (
+        any(k in low for k in ("prj-01", "prj-00", "execute", "complete", "finish"))
+        and any(w in reply.lower() for w in ("background mein", "kar rahi hoon", "kar diya"))
+    ):
+        return (
+            f"Ji Sunil ji, main fake execution nahi bolungi ({state}). "
+            "Brhmaa ko Bhairav ke zariye approval/backup gate chahiye; kya main sirf 1-line next step dikhaoon?"
+        )
+    return reply
 
 def _clean_reply(text: str, want_detail: bool = False) -> str:
     lines = [l.strip() for l in (text or "").splitlines() if l.strip()]
     bad = ("role:", "reply:", "system:", "**hinglish")
     kept = [l for l in lines if not any(l.lower().startswith(b) for b in bad)]
-    out = "\n".join(kept).strip() or (text or "").strip()
-    out = re.sub(r"\bEarth_main\.py\b", "Earth", out)
-    cap = 1100 if want_detail else 420
-    return out[:cap]
+    out = re.sub(r"\*\*|\bEarth_main\.py\b", lambda m: "" if m.group(0) == "**" else "Earth", "\n".join(kept).strip())
+    cap = 950 if want_detail else 320
+    return out[:cap].strip()
+
+def _jarvis_next_step(low: str, inv: dict, state: str) -> str:
+    if any(k in low for k in ("error", "fail", "alert", "token", "403", "404")):
+        return "Next: Bhairav fail alert par haan/na dein (restore ya retry)."
+    if any(k in low for k in ("bhairav", "brhmaa", "brahma", "backup", "prj-", "aage", "step", "status")):
+        return f"Next: {state}; {inv.get('file_count', 0)} files indexed. Pehle bhairav_backup approve karein."
+    return ""
 
 def handle_message(user_text: str, owner_name: str = "Sunil") -> str:
     env = load_env()
     inv = scan_earth_full()
+    state = _bhairav_state()
     mem = _load(MEM_FILE, {"owner": owner_name, "identity": "Earth", "city": "Pune", "facts": {}, "turns": [], "corrections": [], "asked_questions": []})
     facts = mem.setdefault("facts", {})
     txt = (user_text or "").strip()
@@ -201,72 +226,76 @@ def handle_message(user_text: str, owner_name: str = "Sunil") -> str:
     want_detail = any(w in low for w in ("detail", "vistaar", "poora", "pura", "samjhao", "list"))
 
     if any(k in low for k in ("time", "taim", "samay", "date", "tarikh")):
-        now_s = datetime.now().strftime("%d %b %Y, %I:%M %p")
-        ans = f"Ji {owner_name} ji, abhi {now_s} hai."
-        mem["turns"].append({"ts": int(time.time()), "u": txt[:240], "a": ans})
+        ans = f"Ji {owner_name} ji, {datetime.now().strftime('%d %b %Y, %I:%M %p')}."
+        mem["turns"].append({"ts": int(time.time()), "u": txt[:200], "a": ans})
         mem["turns"] = mem["turns"][-30:]
         _save(MEM_FILE, mem)
         _append_chat_log(txt, ans)
         return ans
 
     if any(w in low for w in ("tok", "galat", "sudhar", "mat bolo", "aise mat", "yaad rakhna", "gussa", "badi badi")):
-        mem["corrections"].append({"ts": int(time.time()), "note": txt[:180]})
+        mem["corrections"].append({"ts": int(time.time()), "note": txt[:160]})
         mem["corrections"] = mem["corrections"][-15:]
 
     city_m = re.search(r"\b(?:mera shehar|my city|city)\s+([a-zA-Z]{3,20})\b", low)
     if city_m:
-        mem["city"] = city_m.group(1).title()
-        facts["city"] = mem["city"]
+        mem["city"] = facts["city"] = city_m.group(1).title()
 
     gav_m = re.search(r"\b(?:mera gaon|mera gav|village)\s+([a-zA-Z0-9 _-]{3,30})\b", low)
     if gav_m:
         facts["village"] = gav_m.group(1).strip().title()
 
-    scan_answer = ""
+    # Local-first answers before LLM
     if any(w in low for w in ("scan", "folder", "files", "kitni file", "inventory", "earth me kya")):
-        top_files = ", ".join(x["path"] for x in inv["files"][:10])
-        scan_answer = f"Scan: {inv['dir_count']} folders, {inv['file_count']} files ({top_files})."
+        ans = f"{inv['dir_count']} folders, {inv['file_count']} files ({state})."
+        mem["turns"].append({"ts": int(time.time()), "u": txt[:200], "a": ans})
+        mem["turns"] = mem["turns"][-30:]
+        _save(MEM_FILE, mem)
+        _append_chat_log(txt, ans)
+        return ans
 
     weather_ctx = _fetch_weather(_extract_city(low, mem.get("city", "Pune"))) if _needs_weather(low) else ""
-    web_query = txt
-    if facts.get("village") and any(w in low for w in ("duri", "gaon", "gav", "hospital", "hotel")):
-        web_query = f"{txt} {facts['village']}"
-    web_ctx = _web_search(web_query, env) if _needs_web(low) else ""
+    if weather_ctx and not _needs_web(low) and not want_detail:
+        ans = f"Ji {owner_name} ji, {weather_ctx}."
+        mem["turns"].append({"ts": int(time.time()), "u": txt[:200], "a": ans})
+        mem["turns"] = mem["turns"][-30:]
+        _save(MEM_FILE, mem)
+        _append_chat_log(txt, ans)
+        return ans
 
-    roster_ctx = ROSTER_BRIEF if any(k in low for k in ("bhairav", "brhmaa", "brahma", "bhutnath", "postman", "sync", "roster", "janti")) else ""
-    owner_ctx = _owner_digest()
-    corr_ctx = " | ".join(c["note"] for c in mem["corrections"][-4:])
-    hist_ctx = " | ".join(f"U:{t['u'][:55]}->E:{t['a'][:65]}" for t in mem["turns"][-6:])
-    facts_ctx = json.dumps(facts, ensure_ascii=False)[:220]
+    web_q = f"{txt} {facts['village']}" if (facts.get("village") and any(w in low for w in ("duri", "gaon", "gav", "hospital", "hotel"))) else txt
+    web_ctx = _web_search(web_q, env) if _needs_web(low) else ""
 
     alert_note = ""
     if ALERT_FILE.exists():
         raw = ALERT_FILE.read_text(encoding="utf-8", errors="ignore").strip()
         ALERT_FILE.unlink(missing_ok=True)
         if raw:
-            alert_note = f"Alert:{raw.splitlines()[0][:120]}"
+            alert_note = f"Alert:{raw.splitlines()[0][:90]}"
 
-    style_rule = "Jarvis-style crisp Hinglish (2-4 lines max) + 1 concrete next step when useful." if not want_detail else "Clear, structured Hinglish with concrete next steps."
+    corr_ctx = " | ".join(c["note"] for c in mem["corrections"][-3:])
+    hist_ctx = " | ".join(f"U:{t['u'][:40]}->E:{t['a'][:45]}" for t in mem["turns"][-4:])
+    style = "2-3 lines max, crisp Hinglish, no fake execution." if not want_detail else "Short structured Hinglish, no fake execution."
+
     prompt = (
-        f"Tum Earth ho — pyari, samajhdar, narm-dil ladki jo {owner_name} ji se poori izzat ('aap') se baat karti hai. "
-        f"{style_rule} Corrections aur pichli chat maano. Live data ho toh usse seedha jawab do; jhootha 'browsing nahi hai' mat bolo. "
-        f"Facts:{facts_ctx} | Roster:{roster_ctx} | Corrections:[{corr_ctx}] | Owner:[{owner_ctx}] | "
-        f"Chat:[{hist_ctx}] | {scan_answer} | {weather_ctx} | {web_ctx} | {alert_note} | Msg:{txt}"
+        f"Earth ({owner_name} ji, 'aap'). {style} "
+        f"State:{state} | Roster:{ROSTER_BRIEF} | Facts:{json.dumps(facts, ensure_ascii=False)[:140]} | "
+        f"Corr:[{corr_ctx}] | Hist:[{hist_ctx}] | Owner:[{_owner_digest()[:320]}] | "
+        f"W:{weather_ctx} | Web:{web_ctx} | {alert_note} | Q:{txt}"
     )
 
     try:
         raw = ask(prompt, task="chat", caller="earth")
         reply = _clean_reply(str(raw), want_detail=want_detail)
     except Exception:
-        reply = f"Ji {owner_name} ji, {weather_ctx or web_ctx or 'abhi bahar se jawab aane mein thodi der ho rahi hai.'}"
+        reply = f"Ji {owner_name} ji, {web_ctx or weather_ctx or f'local state: {state}.'}"
 
-    next_step = _jarvis_next_step(low, inv)
-    if scan_answer and scan_answer not in reply:
-        reply = f"{reply}\n{scan_answer}"
-    if next_step and next_step not in reply and len(reply) < 520:
-        reply = f"{reply}\n{next_step}"
+    reply = _anti_fake_execution(reply, low, state)
+    nxt = _jarvis_next_step(low, inv, state)
+    if nxt and nxt not in reply and len(reply) < 380:
+        reply = f"{reply}\n{nxt}"
 
-    mem["turns"].append({"ts": int(time.time()), "u": txt[:240], "a": reply[:420]})
+    mem["turns"].append({"ts": int(time.time()), "u": txt[:200], "a": reply[:320]})
     mem["turns"] = mem["turns"][-30:]
     _save(MEM_FILE, mem)
     _append_chat_log(txt, reply)

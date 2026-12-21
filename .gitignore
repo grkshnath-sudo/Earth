@@ -8,3 +8,12 @@ __pycache__/
 .tg_offset
 Sunil_Owner/
 earth_memory.json
+chat_history.jsonl
+postman.log
+.run_logs/
+bhairav_backup/
+Bhutnath/models.json.bak.live
+Bhairav/decisions_log.json
+Bhairav/locked_files.json
+Bhairav/outbox_from_brhmaa.json
+Brhmaa/coding_research_log.json
