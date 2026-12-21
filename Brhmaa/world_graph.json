@@ -1,0 +1,511 @@
+{
+  "root": "Earth",
+  "targets": {
+    "t1_map": true,
+    "t2_all_files": false,
+    "t3_kismat_locked": true
+  },
+  "nodes": {
+    "Bhutnath/cli.py": {
+      "type": ".py",
+      "size": 123,
+      "imports": [
+        "Bhutnath.gateway",
+        "sys"
+      ]
+    },
+    "Bhutnath/fallback_engine.py": {
+      "type": ".py",
+      "size": 3698,
+      "imports": [
+        "Bhutnath.rating_manager",
+        "Bhutnath.token_manager",
+        "json",
+        "time",
+        "urllib.error",
+        "urllib.request"
+      ]
+    },
+    "Bhutnath/gateway.py": {
+      "type": ".py",
+      "size": 788,
+      "imports": [
+        "Bhutnath.fallback_engine",
+        "Bhutnath.scheduler"
+      ]
+    },
+    "Bhutnath/model_scout.py": {
+      "type": ".py",
+      "size": 2569,
+      "imports": [
+        "Bhutnath.rating_manager",
+        "Bhutnath.token_manager",
+        "json",
+        "pathlib",
+        "urllib.request"
+      ]
+    },
+    "Bhutnath/models.json": {
+      "type": ".json",
+      "size": 4425,
+      "imports": []
+    },
+    "Bhutnath/rating_manager.py": {
+      "type": ".py",
+      "size": 2626,
+      "imports": [
+        "json",
+        "pathlib",
+        "time"
+      ]
+    },
+    "Bhutnath/scheduler.py": {
+      "type": ".py",
+      "size": 392,
+      "imports": [
+        "Bhutnath.model_scout",
+        "Bhutnath.rating_manager",
+        "time"
+      ]
+    },
+    "Bhutnath/token_manager.py": {
+      "type": ".py",
+      "size": 1411,
+      "imports": [
+        "os",
+        "pathlib"
+      ]
+    },
+    "Earth_main.py": {
+      "type": ".py",
+      "size": 8377,
+      "imports": [
+        "Bhutnath.gateway",
+        "ast",
+        "json",
+        "os",
+        "pathlib",
+        "sys",
+        "time"
+      ]
+    },
+    "HOW_TO_USE.md": {
+      "type": ".md",
+      "size": 164,
+      "imports": []
+    },
+    "Sunil_Owner/Active_Projects_and_Plans.json": {
+      "type": ".json",
+      "size": 195,
+      "imports": []
+    },
+    "Sunil_Owner/Daily_Routines_and_Workflows.json": {
+      "type": ".json",
+      "size": 154,
+      "imports": []
+    },
+    "Sunil_Owner/MH12RP6378/maintenance.json": {
+      "type": ".json",
+      "size": 165,
+      "imports": []
+    },
+    "Sunil_Owner/Personal_items/sizes_and_items.json": {
+      "type": ".json",
+      "size": 210,
+      "imports": []
+    },
+    "Sunil_Owner/Sunil_Soul_and_Mindset.json": {
+      "type": ".json",
+      "size": 556,
+      "imports": []
+    },
+    "Sunil_Owner/Sunil_profile.json": {
+      "type": ".json",
+      "size": 843,
+      "imports": []
+    },
+    "Sunil_Owner/Technical_and_Personal_Interests.json": {
+      "type": ".json",
+      "size": 209,
+      "imports": []
+    },
+    "Sunil_Owner/Vision_and_Philosophy.json": {
+      "type": ".json",
+      "size": 91,
+      "imports": []
+    },
+    "Sync_Vault/README_VAULT.md": {
+      "type": ".md",
+      "size": 209,
+      "imports": []
+    },
+    "Sync_Vault/cloud_brain_worker.py": {
+      "type": ".py",
+      "size": 6232,
+      "imports": [
+        "Sync_Vault.sync_guard",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "psycopg",
+        "sync_guard",
+        "sys",
+        "time",
+        "urllib.request"
+      ]
+    },
+    "Sync_Vault/git_worker.py": {
+      "type": ".py",
+      "size": 3226,
+      "imports": [
+        "Sync_Vault.sync_guard",
+        "json",
+        "os",
+        "pathlib",
+        "subprocess",
+        "sync_guard",
+        "sys",
+        "time"
+      ]
+    },
+    "Sync_Vault/restore_earth.py": {
+      "type": ".py",
+      "size": 713,
+      "imports": [
+        "Sync_Vault.cloud_brain_worker",
+        "Sync_Vault.git_worker",
+        "cloud_brain_worker",
+        "git_worker",
+        "json",
+        "pathlib",
+        "sys"
+      ]
+    },
+    "Sync_Vault/sync_guard.py": {
+      "type": ".py",
+      "size": 3514,
+      "imports": [
+        "hashlib",
+        "json",
+        "pathlib",
+        "re",
+        "time"
+      ]
+    },
+    "earth_characters.json": {
+      "type": ".json",
+      "size": 375,
+      "imports": []
+    },
+    "earth_memory.json": {
+      "type": ".json",
+      "size": 1274,
+      "imports": []
+    },
+    "earth_roster.json": {
+      "type": ".json",
+      "size": 646,
+      "imports": []
+    },
+    "owner_digest.json": {
+      "type": ".json",
+      "size": 2033,
+      "imports": []
+    },
+    "postman.log": {
+      "type": ".log",
+      "size": 456,
+      "imports": []
+    },
+    "telegram_postman.py": {
+      "type": ".py",
+      "size": 2819,
+      "imports": [
+        "Bhutnath.token_manager",
+        "Earth_main",
+        "json",
+        "pathlib",
+        "threading",
+        "time",
+        "urllib.parse",
+        "urllib.request"
+      ]
+    }
+  },
+  "edges": [
+    {
+      "from": "Bhutnath/cli.py",
+      "to": "Bhutnath.gateway"
+    },
+    {
+      "from": "Bhutnath/cli.py",
+      "to": "sys"
+    },
+    {
+      "from": "Bhutnath/fallback_engine.py",
+      "to": "Bhutnath.rating_manager"
+    },
+    {
+      "from": "Bhutnath/fallback_engine.py",
+      "to": "Bhutnath.token_manager"
+    },
+    {
+      "from": "Bhutnath/fallback_engine.py",
+      "to": "json"
+    },
+    {
+      "from": "Bhutnath/fallback_engine.py",
+      "to": "time"
+    },
+    {
+      "from": "Bhutnath/fallback_engine.py",
+      "to": "urllib.error"
+    },
+    {
+      "from": "Bhutnath/fallback_engine.py",
+      "to": "urllib.request"
+    },
+    {
+      "from": "Bhutnath/gateway.py",
+      "to": "Bhutnath.fallback_engine"
+    },
+    {
+      "from": "Bhutnath/gateway.py",
+      "to": "Bhutnath.scheduler"
+    },
+    {
+      "from": "Bhutnath/model_scout.py",
+      "to": "Bhutnath.rating_manager"
+    },
+    {
+      "from": "Bhutnath/model_scout.py",
+      "to": "Bhutnath.token_manager"
+    },
+    {
+      "from": "Bhutnath/model_scout.py",
+      "to": "json"
+    },
+    {
+      "from": "Bhutnath/model_scout.py",
+      "to": "pathlib"
+    },
+    {
+      "from": "Bhutnath/model_scout.py",
+      "to": "urllib.request"
+    },
+    {
+      "from": "Bhutnath/rating_manager.py",
+      "to": "json"
+    },
+    {
+      "from": "Bhutnath/rating_manager.py",
+      "to": "pathlib"
+    },
+    {
+      "from": "Bhutnath/rating_manager.py",
+      "to": "time"
+    },
+    {
+      "from": "Bhutnath/scheduler.py",
+      "to": "Bhutnath.model_scout"
+    },
+    {
+      "from": "Bhutnath/scheduler.py",
+      "to": "Bhutnath.rating_manager"
+    },
+    {
+      "from": "Bhutnath/scheduler.py",
+      "to": "time"
+    },
+    {
+      "from": "Bhutnath/token_manager.py",
+      "to": "os"
+    },
+    {
+      "from": "Bhutnath/token_manager.py",
+      "to": "pathlib"
+    },
+    {
+      "from": "Earth_main.py",
+      "to": "Bhutnath.gateway"
+    },
+    {
+      "from": "Earth_main.py",
+      "to": "ast"
+    },
+    {
+      "from": "Earth_main.py",
+      "to": "json"
+    },
+    {
+      "from": "Earth_main.py",
+      "to": "os"
+    },
+    {
+      "from": "Earth_main.py",
+      "to": "pathlib"
+    },
+    {
+      "from": "Earth_main.py",
+      "to": "sys"
+    },
+    {
+      "from": "Earth_main.py",
+      "to": "time"
+    },
+    {
+      "from": "Sync_Vault/cloud_brain_worker.py",
+      "to": "Sync_Vault.sync_guard"
+    },
+    {
+      "from": "Sync_Vault/cloud_brain_worker.py",
+      "to": "hashlib"
+    },
+    {
+      "from": "Sync_Vault/cloud_brain_worker.py",
+      "to": "json"
+    },
+    {
+      "from": "Sync_Vault/cloud_brain_worker.py",
+      "to": "os"
+    },
+    {
+      "from": "Sync_Vault/cloud_brain_worker.py",
+      "to": "pathlib"
+    },
+    {
+      "from": "Sync_Vault/cloud_brain_worker.py",
+      "to": "psycopg"
+    },
+    {
+      "from": "Sync_Vault/cloud_brain_worker.py",
+      "to": "sync_guard"
+    },
+    {
+      "from": "Sync_Vault/cloud_brain_worker.py",
+      "to": "sys"
+    },
+    {
+      "from": "Sync_Vault/cloud_brain_worker.py",
+      "to": "time"
+    },
+    {
+      "from": "Sync_Vault/cloud_brain_worker.py",
+      "to": "urllib.request"
+    },
+    {
+      "from": "Sync_Vault/git_worker.py",
+      "to": "Sync_Vault.sync_guard"
+    },
+    {
+      "from": "Sync_Vault/git_worker.py",
+      "to": "json"
+    },
+    {
+      "from": "Sync_Vault/git_worker.py",
+      "to": "os"
+    },
+    {
+      "from": "Sync_Vault/git_worker.py",
+      "to": "pathlib"
+    },
+    {
+      "from": "Sync_Vault/git_worker.py",
+      "to": "subprocess"
+    },
+    {
+      "from": "Sync_Vault/git_worker.py",
+      "to": "sync_guard"
+    },
+    {
+      "from": "Sync_Vault/git_worker.py",
+      "to": "sys"
+    },
+    {
+      "from": "Sync_Vault/git_worker.py",
+      "to": "time"
+    },
+    {
+      "from": "Sync_Vault/restore_earth.py",
+      "to": "Sync_Vault.cloud_brain_worker"
+    },
+    {
+      "from": "Sync_Vault/restore_earth.py",
+      "to": "Sync_Vault.git_worker"
+    },
+    {
+      "from": "Sync_Vault/restore_earth.py",
+      "to": "cloud_brain_worker"
+    },
+    {
+      "from": "Sync_Vault/restore_earth.py",
+      "to": "git_worker"
+    },
+    {
+      "from": "Sync_Vault/restore_earth.py",
+      "to": "json"
+    },
+    {
+      "from": "Sync_Vault/restore_earth.py",
+      "to": "pathlib"
+    },
+    {
+      "from": "Sync_Vault/restore_earth.py",
+      "to": "sys"
+    },
+    {
+      "from": "Sync_Vault/sync_guard.py",
+      "to": "hashlib"
+    },
+    {
+      "from": "Sync_Vault/sync_guard.py",
+      "to": "json"
+    },
+    {
+      "from": "Sync_Vault/sync_guard.py",
+      "to": "pathlib"
+    },
+    {
+      "from": "Sync_Vault/sync_guard.py",
+      "to": "re"
+    },
+    {
+      "from": "Sync_Vault/sync_guard.py",
+      "to": "time"
+    },
+    {
+      "from": "telegram_postman.py",
+      "to": "Bhutnath.token_manager"
+    },
+    {
+      "from": "telegram_postman.py",
+      "to": "Earth_main"
+    },
+    {
+      "from": "telegram_postman.py",
+      "to": "json"
+    },
+    {
+      "from": "telegram_postman.py",
+      "to": "pathlib"
+    },
+    {
+      "from": "telegram_postman.py",
+      "to": "threading"
+    },
+    {
+      "from": "telegram_postman.py",
+      "to": "time"
+    },
+    {
+      "from": "telegram_postman.py",
+      "to": "urllib.parse"
+    },
+    {
+      "from": "telegram_postman.py",
+      "to": "urllib.request"
+    }
+  ],
+  "node_count": 29
+}

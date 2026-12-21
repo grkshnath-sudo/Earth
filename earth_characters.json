@@ -1,0 +1,17 @@
+{
+  "characters": {
+    "telegram_postman.py": {
+      "suggested_name": "Postman",
+      "desc": "Sandesh laane-le jaane wala."
+    },
+    "Bhutnath": {
+      "suggested_name": "Bhutnath",
+      "desc": "Fallback aur model engine."
+    },
+    "Earth_main.py": {
+      "suggested_name": "Dharti Mata ji",
+      "desc": "Duniya ki rakshak."
+    }
+  },
+  "pending_names": {}
+}

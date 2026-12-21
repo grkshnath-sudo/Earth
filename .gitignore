@@ -1,0 +1,10 @@
+.env
+TOKEN_ALERT.txt
+__pycache__/
+*.pyc
+.backups/
+.sync_state/
+*.bak
+.tg_offset
+Sunil_Owner/
+earth_memory.json

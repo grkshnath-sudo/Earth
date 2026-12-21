@@ -1,0 +1,29 @@
+{
+  "pending": [],
+  "known": {
+    "Bhairav": {
+      "role": "Bhairav",
+      "desc": "Guard & router."
+    },
+    "Bhutnath": {
+      "role": "Bhutnath",
+      "desc": "External LLM gateway & fallback."
+    },
+    "Brhmaa": {
+      "role": "Brhmaa",
+      "desc": "Builder, scanner & proposal engine."
+    },
+    "Earth_main.py": {
+      "role": "Earth",
+      "desc": "Main command & best-friend/Jarvis interface for Sunil."
+    },
+    "Sync_Vault": {
+      "role": "Sync_Vault",
+      "desc": "Git & cloud snapshot workers."
+    },
+    "telegram_postman.py": {
+      "role": "Postman",
+      "desc": "Telegram transport bridge."
+    }
+  }
+}

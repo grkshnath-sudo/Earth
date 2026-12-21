@@ -1,0 +1,14 @@
+{
+  "files": {
+    "Sunil_profile.json": "{\"personal_identity\": {\"name\": \"सुनील (Sunil)\", \"zodiac_sign\": \"कुंभ (Aquarius)\", \"deity\": \"महादेव (Lord Shiva)\"}, \"origins_and_location\": {\"native_village\": \"रुई छत्तीशी (Ruichhattishi)\", \"district\": \"अहिल्यानगर (Nagar)\", \"state\": \"महाराष्ट्र\", \"country\": \"भा...",
+    "Sunil_Soul_and_Mindset.json": "{\"file_name\": \"Sunil_Soul_and_Mindset.json\", \"owner\": \"Sunil\", \"ai_assistant\": \"Earth\", \"core_bridge_target\": \"Earth_main.py\", \"identity_and_essence\": {\"core_nature\": \"Akelapan hi aatmik shakti hai, jahan bina kisi shor-sharabe ke dimag me poora brahmand aur l...",
+    "Vision_and_Philosophy.json": "{\"owner\": \"Sunil\", \"ai_assistant\": \"Earth\", \"core_bridge_target\": \"Earth_main.py\"}",
+    "Technical_and_Personal_Interests.json": "{\"owner\": \"Sunil\", \"ai_assistant\": \"Earth\", \"core_bridge_target\": \"Earth_main.py\", \"constraints\": [\"Indian Constitution ka poora samman\", \"contradiction hone par logical argumentation\"]}",
+    "Active_Projects_and_Plans.json": "{\"owner\": \"Sunil\", \"ai_assistant\": \"Earth\", \"core_bridge_target\": \"Earth_main.py\", \"projects\": [\"PRJ-00\", \"PRJ-01\", \"PRJ-02\", \"PRJ-03\", \"PRJ-04\", \"PRJ-05\"]}",
+    "Daily_Routines_and_Workflows.json": "{\"owner\": \"Sunil\", \"ai_assistant\": \"Earth\", \"core_bridge_target\": \"Earth_main.py\", \"work_profile\": \"TVS auto-rickshaw (Ola/Rapido; Uber band)\"}"
+  },
+  "extras": {
+    "MH12RP6378/maintenance.json": "{\"vehicle\": \"MH12RP6378\", \"owner\": \"Sunil\", \"notes\": [{\"title\": \"में maintenance\", \"entry\": \"Injan oil change 14 October\"}]}",
+    "Personal_items/sizes_and_items.json": "{\"owner\": \"Sunil\", \"vault_type\": \"zero_llm_quick_vault\", \"clothing_sizes\": {\"baniyan\": \"90\", \"underwear\": \"90\", \"pant\": \"30/32\", \"shirt\": \"L (40/42)\"}, \"other_personal_items\": {}}"
+  }
+}

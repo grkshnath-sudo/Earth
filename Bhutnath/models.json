@@ -1,0 +1,191 @@
+{
+  "last_scout_ts": 1797846587,
+  "scout_interval_sec": 21600,
+  "quarantine_ttl_sec": 2592000,
+  "categories": {
+    "chat": [
+      {
+        "provider": "openrouter",
+        "model": "~recursive/flint-latest:free",
+        "rating": 10.0,
+        "fails": 0,
+        "quarantined_until": 0,
+        "avg_ms": 119485
+      },
+      {
+        "provider": "openrouter",
+        "model": "recursive/flint-v1.1:free",
+        "rating": 3.75,
+        "fails": 0,
+        "quarantined_until": 0,
+        "avg_ms": 31986
+      },
+      {
+        "provider": "openrouter",
+        "model": "scaledown/toolcall:free",
+        "rating": 3.5,
+        "fails": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "liquid/lfm-3-1.7b:free",
+        "rating": 3.5,
+        "fails": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "rating": 3.5,
+        "fails": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "~z-ai/glm-latest:free",
+        "rating": 3.5,
+        "fails": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "z-ai/glm-5.3:free",
+        "rating": 3.5,
+        "fails": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3.5-lightning:free",
+        "rating": 3.5,
+        "fails": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "rating": 3.5,
+        "fails": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "google/gemma-4-26b-a4b-it:free",
+        "rating": 3.5,
+        "fails": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "google/gemma-4-31b-it:free",
+        "rating": 3.5,
+        "fails": 0
+      },
+      {
+        "provider": "groq",
+        "model": "llama-3.3-70b-versatile",
+        "rating": 3.4,
+        "fails": 2,
+        "quarantined_until": 0,
+        "avg_ms": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "prime-intellect/intellect-4:free",
+        "rating": 2.95,
+        "fails": 1,
+        "quarantined_until": 0,
+        "avg_ms": 4741
+      },
+      {
+        "provider": "openrouter",
+        "model": "meta-llama/llama-3.3-70b-instruct:free",
+        "rating": 2.9,
+        "fails": 2,
+        "quarantined_until": 0,
+        "avg_ms": 0
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-2.5-flash",
+        "rating": 2.9,
+        "fails": 2,
+        "quarantined_until": 0,
+        "avg_ms": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "scaledown/toolcall-fast:free",
+        "rating": 2.7,
+        "fails": 1
+      },
+      {
+        "provider": "openrouter",
+        "model": "google/lyria-4",
+        "rating": 2.7,
+        "fails": 1
+      }
+    ],
+    "coding": [
+      {
+        "provider": "groq",
+        "model": "qwen-2.5-coder-32b",
+        "rating": 5.0,
+        "fails": 0,
+        "quarantined_until": 0,
+        "avg_ms": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "qwen/qwen-2.5-coder-32b-instruct:free",
+        "rating": 4.6,
+        "fails": 0,
+        "quarantined_until": 0,
+        "avg_ms": 0
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-2.5-flash",
+        "rating": 4.4,
+        "fails": 0,
+        "quarantined_until": 0,
+        "avg_ms": 0
+      }
+    ],
+    "thinking": [
+      {
+        "provider": "openrouter",
+        "model": "deepseek/deepseek-r1:free",
+        "rating": 4.8,
+        "fails": 0,
+        "quarantined_until": 0,
+        "avg_ms": 0
+      },
+      {
+        "provider": "groq",
+        "model": "deepseek-r1-distill-llama-70b",
+        "rating": 4.5,
+        "fails": 0,
+        "quarantined_until": 0,
+        "avg_ms": 0
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-2.5-pro",
+        "rating": 4.6,
+        "fails": 0,
+        "quarantined_until": 0,
+        "avg_ms": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "rating": 3.5,
+        "fails": 0
+      }
+    ]
+  },
+  "caller_prefs": {
+    "healthcheck": {
+      "category": "chat",
+      "provider": "openrouter",
+      "model": "prime-intellect/intellect-4:free",
+      "ts": 1797676172
+    }
+  },
+  "dormant_models": [],
+  "recommended_better_providers": []
+}

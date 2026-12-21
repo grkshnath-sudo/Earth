@@ -1,0 +1,19 @@
+{
+  "owner": "Sunil",
+  "scope": "internal_workshop",
+  "gateway_contract": {"module": "Bhutnath.gateway", "fn": "ask", "caller": "brhmaa"},
+  "targets": {
+    "target_1": "Map full Earth folder connections & call graph",
+    "target_2": "1-file-per-cycle proposal -> Bhairav -> Sunil ha/na -> sandbox -> Khushi alert",
+    "target_3": "After explicit Sunil approval, create ~/Kismat outside Earth with Director Goraksh + 6 specialists"
+  },
+  "kismat_roles": [
+    "Director Goraksh",
+    "Data Architect",
+    "Model Maker",
+    "System Guardian",
+    "Specialist Models",
+    "API Agent",
+    "Meta-Agent"
+  ]
+}
