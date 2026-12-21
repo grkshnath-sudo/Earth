@@ -1,145 +1,40 @@
 {
-  "last_scout_ts": 1797846587,
+  "last_scout_ts": 0,
   "scout_interval_sec": 21600,
   "quarantine_ttl_sec": 2592000,
+  "max_acceptable_ms": 25000,
   "categories": {
     "chat": [
       {
-        "provider": "openrouter",
-        "model": "~recursive/flint-latest:free",
+        "provider": "gemini",
+        "model": "gemini-flash-lite-latest",
         "rating": 10.0,
         "fails": 0,
         "quarantined_until": 0,
-        "avg_ms": 119485
-      },
-      {
-        "provider": "openrouter",
-        "model": "recursive/flint-v1.1:free",
-        "rating": 3.75,
-        "fails": 0,
-        "quarantined_until": 0,
-        "avg_ms": 31986
-      },
-      {
-        "provider": "openrouter",
-        "model": "scaledown/toolcall:free",
-        "rating": 3.5,
-        "fails": 0
-      },
-      {
-        "provider": "openrouter",
-        "model": "liquid/lfm-3-1.7b:free",
-        "rating": 3.5,
-        "fails": 0
-      },
-      {
-        "provider": "openrouter",
-        "model": "nvidia/nemotron-3.5-super-vl:free",
-        "rating": 3.5,
-        "fails": 0
-      },
-      {
-        "provider": "openrouter",
-        "model": "~z-ai/glm-latest:free",
-        "rating": 3.5,
-        "fails": 0
-      },
-      {
-        "provider": "openrouter",
-        "model": "z-ai/glm-5.3:free",
-        "rating": 3.5,
-        "fails": 0
-      },
-      {
-        "provider": "openrouter",
-        "model": "nvidia/nemotron-3.5-lightning:free",
-        "rating": 3.5,
-        "fails": 0
-      },
-      {
-        "provider": "openrouter",
-        "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-        "rating": 3.5,
-        "fails": 0
-      },
-      {
-        "provider": "openrouter",
-        "model": "google/gemma-4-26b-a4b-it:free",
-        "rating": 3.5,
-        "fails": 0
-      },
-      {
-        "provider": "openrouter",
-        "model": "google/gemma-4-31b-it:free",
-        "rating": 3.5,
-        "fails": 0
-      },
-      {
-        "provider": "groq",
-        "model": "llama-3.3-70b-versatile",
-        "rating": 3.4,
-        "fails": 2,
-        "quarantined_until": 0,
-        "avg_ms": 0
-      },
-      {
-        "provider": "openrouter",
-        "model": "prime-intellect/intellect-4:free",
-        "rating": 2.95,
-        "fails": 1,
-        "quarantined_until": 0,
-        "avg_ms": 4741
-      },
-      {
-        "provider": "openrouter",
-        "model": "meta-llama/llama-3.3-70b-instruct:free",
-        "rating": 2.9,
-        "fails": 2,
-        "quarantined_until": 0,
-        "avg_ms": 0
-      },
-      {
-        "provider": "gemini",
-        "model": "gemini-2.5-flash",
-        "rating": 2.9,
-        "fails": 2,
-        "quarantined_until": 0,
-        "avg_ms": 0
-      },
-      {
-        "provider": "openrouter",
-        "model": "scaledown/toolcall-fast:free",
-        "rating": 2.7,
-        "fails": 1
-      },
-      {
-        "provider": "openrouter",
-        "model": "google/lyria-4",
-        "rating": 2.7,
-        "fails": 1
+        "avg_ms": 1991
       }
     ],
     "coding": [
       {
-        "provider": "groq",
-        "model": "qwen-2.5-coder-32b",
+        "provider": "gemini",
+        "model": "gemini-2.5-pro",
         "rating": 5.0,
         "fails": 0,
         "quarantined_until": 0,
         "avg_ms": 0
       },
       {
-        "provider": "openrouter",
-        "model": "qwen/qwen-2.5-coder-32b-instruct:free",
-        "rating": 4.6,
+        "provider": "gemini",
+        "model": "gemini-flash-latest",
+        "rating": 4.7,
         "fails": 0,
         "quarantined_until": 0,
         "avg_ms": 0
       },
       {
-        "provider": "gemini",
-        "model": "gemini-2.5-flash",
-        "rating": 4.4,
+        "provider": "openrouter",
+        "model": "prime-intellect/intellect-4:free",
+        "rating": 4.5,
         "fails": 0,
         "quarantined_until": 0,
         "avg_ms": 0
@@ -147,45 +42,77 @@
     ],
     "thinking": [
       {
-        "provider": "openrouter",
-        "model": "deepseek/deepseek-r1:free",
-        "rating": 4.8,
-        "fails": 0,
-        "quarantined_until": 0,
-        "avg_ms": 0
-      },
-      {
-        "provider": "groq",
-        "model": "deepseek-r1-distill-llama-70b",
-        "rating": 4.5,
-        "fails": 0,
-        "quarantined_until": 0,
-        "avg_ms": 0
-      },
-      {
         "provider": "gemini",
         "model": "gemini-2.5-pro",
+        "rating": 5.1,
+        "fails": 0,
+        "quarantined_until": 0,
+        "avg_ms": 0
+      },
+      {
+        "provider": "openrouter",
+        "model": "z-ai/glm-5.3:free",
         "rating": 4.6,
         "fails": 0,
         "quarantined_until": 0,
         "avg_ms": 0
       },
       {
-        "provider": "openrouter",
-        "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-        "rating": 3.5,
-        "fails": 0
+        "provider": "gemini",
+        "model": "gemini-flash-latest",
+        "rating": 4.5,
+        "fails": 0,
+        "quarantined_until": 0,
+        "avg_ms": 0
       }
     ]
   },
   "caller_prefs": {
-    "healthcheck": {
+    "earth": {
+      "category": "chat",
+      "provider": "gemini",
+      "model": "gemini-flash-lite-latest",
+      "ts": 1797864020
+    }
+  },
+  "dormant_models": [
+    {
+      "provider": "groq",
+      "model": "llama-3.3-70b-versatile",
+      "reason": "HTTP 403"
+    },
+    {
+      "category": "chat",
+      "provider": "gemini",
+      "model": "gemini-flash-latest",
+      "since": 1797862422,
+      "recheck_after": 1800454422,
+      "reason": "gemini/gemini-flash-latest: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "category": "chat",
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "since": 1797862423,
+      "recheck_after": 1800454423,
+      "reason": "gemini/gemini-2.5-flash: HTTP Error 404: Not Found"
+    },
+    {
       "category": "chat",
       "provider": "openrouter",
       "model": "prime-intellect/intellect-4:free",
-      "ts": 1797676172
+      "since": 1797862425,
+      "recheck_after": 1800454425,
+      "reason": "openrouter/prime-intellect/intellect-4:free: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "chat",
+      "provider": "openrouter",
+      "model": "z-ai/glm-5.3:free",
+      "since": 1797862426,
+      "recheck_after": 1800454426,
+      "reason": "openrouter/z-ai/glm-5.3:free: HTTP Error 429: Too Many Requests"
     }
-  },
-  "dormant_models": [],
+  ],
   "recommended_better_providers": []
 }

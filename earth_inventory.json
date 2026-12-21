@@ -1,0 +1,241 @@
+{
+  "scanned_at": 1797864018,
+  "dir_count": 8,
+  "file_count": 56,
+  "dirs": [
+    "Bhairav",
+    "Bhutnath",
+    "Brhmaa",
+    "Praneel",
+    "Sunil_Owner",
+    "Sync_Vault",
+    "Sunil_Owner/MH12RP6378",
+    "Sunil_Owner/Personal_items"
+  ],
+  "files": [
+    {
+      "path": "Earth_main.py",
+      "bytes": 12175
+    },
+    {
+      "path": "HOW_TO_USE.md",
+      "bytes": 164
+    },
+    {
+      "path": "chat_history.jsonl",
+      "bytes": 7647
+    },
+    {
+      "path": "earth_characters.json",
+      "bytes": 375
+    },
+    {
+      "path": "earth_inventory.json",
+      "bytes": 4467
+    },
+    {
+      "path": "earth_memory.json",
+      "bytes": 9907
+    },
+    {
+      "path": "earth_roster.json",
+      "bytes": 646
+    },
+    {
+      "path": "owner_digest.json",
+      "bytes": 2033
+    },
+    {
+      "path": "postman.log",
+      "bytes": 1559
+    },
+    {
+      "path": "telegram_postman.py",
+      "bytes": 2819
+    },
+    {
+      "path": "Bhutnath/cli.py",
+      "bytes": 123
+    },
+    {
+      "path": "Bhutnath/fallback_engine.py",
+      "bytes": 4086
+    },
+    {
+      "path": "Bhutnath/gateway.py",
+      "bytes": 805
+    },
+    {
+      "path": "Bhutnath/model_scout.py",
+      "bytes": 2569
+    },
+    {
+      "path": "Bhutnath/models.json",
+      "bytes": 2851
+    },
+    {
+      "path": "Bhutnath/models.json.bak",
+      "bytes": 4426
+    },
+    {
+      "path": "Bhutnath/models.json.bak.live",
+      "bytes": 2171
+    },
+    {
+      "path": "Bhutnath/rating_manager.py",
+      "bytes": 2919
+    },
+    {
+      "path": "Bhutnath/scheduler.py",
+      "bytes": 392
+    },
+    {
+      "path": "Bhutnath/token_manager.py",
+      "bytes": 1411
+    },
+    {
+      "path": "Sunil_Owner/Active_Projects_and_Plans.json",
+      "bytes": 195
+    },
+    {
+      "path": "Sunil_Owner/Daily_Routines_and_Workflows.json",
+      "bytes": 154
+    },
+    {
+      "path": "Sunil_Owner/Sunil_Soul_and_Mindset.json",
+      "bytes": 556
+    },
+    {
+      "path": "Sunil_Owner/Sunil_profile.json",
+      "bytes": 843
+    },
+    {
+      "path": "Sunil_Owner/Technical_and_Personal_Interests.json",
+      "bytes": 209
+    },
+    {
+      "path": "Sunil_Owner/Vision_and_Philosophy.json",
+      "bytes": 91
+    },
+    {
+      "path": "Sunil_Owner/MH12RP6378/maintenance.json",
+      "bytes": 165
+    },
+    {
+      "path": "Sunil_Owner/Personal_items/sizes_and_items.json",
+      "bytes": 210
+    },
+    {
+      "path": "Sync_Vault/README_VAULT.md",
+      "bytes": 209
+    },
+    {
+      "path": "Sync_Vault/cloud_brain_worker.py",
+      "bytes": 6232
+    },
+    {
+      "path": "Sync_Vault/git_worker.py",
+      "bytes": 3226
+    },
+    {
+      "path": "Sync_Vault/restore_earth.py",
+      "bytes": 713
+    },
+    {
+      "path": "Sync_Vault/sync_guard.py",
+      "bytes": 3514
+    },
+    {
+      "path": "Brhmaa/__init__.py",
+      "bytes": 159
+    },
+    {
+      "path": "Brhmaa/approvals_queue.json",
+      "bytes": 52
+    },
+    {
+      "path": "Brhmaa/brahma_core.py",
+      "bytes": 2573
+    },
+    {
+      "path": "Brhmaa/brahma_memory.json",
+      "bytes": 81
+    },
+    {
+      "path": "Brhmaa/brahma_worker.py",
+      "bytes": 1104
+    },
+    {
+      "path": "Brhmaa/earth_scanner.py",
+      "bytes": 1801
+    },
+    {
+      "path": "Brhmaa/handoff_bhairav.py",
+      "bytes": 798
+    },
+    {
+      "path": "Brhmaa/proposal_engine.py",
+      "bytes": 2426
+    },
+    {
+      "path": "Brhmaa/sandbox_lab.py",
+      "bytes": 1746
+    },
+    {
+      "path": "Brhmaa/study_guide.py",
+      "bytes": 541
+    },
+    {
+      "path": "Brhmaa/workshop_manifest.json",
+      "bytes": 615
+    },
+    {
+      "path": "Brhmaa/world_graph.json",
+      "bytes": 10147
+    },
+    {
+      "path": "Praneel/__init__.py",
+      "bytes": 84
+    },
+    {
+      "path": "Praneel/jarvis_reality.py",
+      "bytes": 362
+    },
+    {
+      "path": "Praneel/owner_reader.py",
+      "bytes": 743
+    },
+    {
+      "path": "Praneel/praneel_core.py",
+      "bytes": 1092
+    },
+    {
+      "path": "Praneel/web_researcher.py",
+      "bytes": 688
+    },
+    {
+      "path": "Bhairav/__init__.py",
+      "bytes": 565
+    },
+    {
+      "path": "Bhairav/bridge.py",
+      "bytes": 1566
+    },
+    {
+      "path": "Bhairav/bus_events.json",
+      "bytes": 3
+    },
+    {
+      "path": "Bhairav/guard_router.py",
+      "bytes": 4474
+    },
+    {
+      "path": "Bhairav/memory_alerts.json",
+      "bytes": 3
+    },
+    {
+      "path": "Bhairav/muted_alerts.json",
+      "bytes": 3
+    }
+  ]
+}

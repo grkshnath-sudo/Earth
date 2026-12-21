@@ -12,6 +12,7 @@ def detect_category(prompt: str, task: str = "auto") -> str:
     return "chat"
 
 def ask(prompt: str, task: str = "auto", caller: str = "", sync_scout: bool = False) -> str:
-    run_scout_if_due(force=sync_scout)
+    if sync_scout:
+        run_scout_if_due(force=True)
     cat = detect_category(prompt, task)
     return run_with_fallback(cat, prompt, caller=caller)
