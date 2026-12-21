@@ -11,7 +11,7 @@
         "rating": 10.0,
         "fails": 0,
         "quarantined_until": 0,
-        "avg_ms": 1991
+        "avg_ms": 4483
       }
     ],
     "coding": [
@@ -72,7 +72,7 @@
       "category": "chat",
       "provider": "gemini",
       "model": "gemini-flash-lite-latest",
-      "ts": 1797864020
+      "ts": 1797892402
     }
   },
   "dormant_models": [

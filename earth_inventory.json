@@ -1,7 +1,7 @@
 {
-  "scanned_at": 1797864018,
+  "scanned_at": 1797892396,
   "dir_count": 8,
-  "file_count": 56,
+  "file_count": 61,
   "dirs": [
     "Bhairav",
     "Bhutnath",
@@ -15,7 +15,7 @@
   "files": [
     {
       "path": "Earth_main.py",
-      "bytes": 12175
+      "bytes": 13341
     },
     {
       "path": "HOW_TO_USE.md",
@@ -23,7 +23,7 @@
     },
     {
       "path": "chat_history.jsonl",
-      "bytes": 7647
+      "bytes": 16902
     },
     {
       "path": "earth_characters.json",
@@ -31,11 +31,11 @@
     },
     {
       "path": "earth_inventory.json",
-      "bytes": 4467
+      "bytes": 4853
     },
     {
       "path": "earth_memory.json",
-      "bytes": 9907
+      "bytes": 9375
     },
     {
       "path": "earth_roster.json",
@@ -47,7 +47,7 @@
     },
     {
       "path": "postman.log",
-      "bytes": 1559
+      "bytes": 1588
     },
     {
       "path": "telegram_postman.py",
@@ -95,7 +95,7 @@
     },
     {
       "path": "Sunil_Owner/Active_Projects_and_Plans.json",
-      "bytes": 195
+      "bytes": 4479
     },
     {
       "path": "Sunil_Owner/Daily_Routines_and_Workflows.json",
@@ -115,7 +115,7 @@
     },
     {
       "path": "Sunil_Owner/Vision_and_Philosophy.json",
-      "bytes": 91
+      "bytes": 4820
     },
     {
       "path": "Sunil_Owner/MH12RP6378/maintenance.json",
@@ -155,7 +155,7 @@
     },
     {
       "path": "Brhmaa/brahma_core.py",
-      "bytes": 2573
+      "bytes": 3079
     },
     {
       "path": "Brhmaa/brahma_memory.json",
@@ -163,7 +163,11 @@
     },
     {
       "path": "Brhmaa/brahma_worker.py",
-      "bytes": 1104
+      "bytes": 1400
+    },
+    {
+      "path": "Brhmaa/coding_research_log.json",
+      "bytes": 0
     },
     {
       "path": "Brhmaa/earth_scanner.py",
@@ -171,11 +175,11 @@
     },
     {
       "path": "Brhmaa/handoff_bhairav.py",
-      "bytes": 798
+      "bytes": 1147
     },
     {
       "path": "Brhmaa/proposal_engine.py",
-      "bytes": 2426
+      "bytes": 3009
     },
     {
       "path": "Brhmaa/sandbox_lab.py",
@@ -215,19 +219,31 @@
     },
     {
       "path": "Bhairav/__init__.py",
-      "bytes": 565
+      "bytes": 553
     },
     {
       "path": "Bhairav/bridge.py",
-      "bytes": 1566
+      "bytes": 2263
     },
     {
       "path": "Bhairav/bus_events.json",
-      "bytes": 3
+      "bytes": 287
+    },
+    {
+      "path": "Bhairav/decisions_log.json",
+      "bytes": 0
+    },
+    {
+      "path": "Bhairav/folder_acl.json",
+      "bytes": 1155
     },
     {
       "path": "Bhairav/guard_router.py",
-      "bytes": 4474
+      "bytes": 8990
+    },
+    {
+      "path": "Bhairav/locked_files.json",
+      "bytes": 0
     },
     {
       "path": "Bhairav/memory_alerts.json",
@@ -236,6 +252,10 @@
     {
       "path": "Bhairav/muted_alerts.json",
       "bytes": 3
+    },
+    {
+      "path": "Bhairav/outbox_from_brhmaa.json",
+      "bytes": 0
     }
   ]
 }
