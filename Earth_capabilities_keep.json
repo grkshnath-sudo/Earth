@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "must_keep_in_earth": [
+    "RADAR_HOOK_V1",
+    "_sanitize_reply_for_user",
+    "_bhairav_state"
+  ],
+  "must_keep_files": [
+    "Radar/manifest.json",
+    "Radar/loader.py",
+    "Radar/radar_client.py",
+    "Radar/intent_resolver.py",
+    "Radar/watch_list.json",
+    "Bhairav/auto_registry.py",
+    "Bhairav/modules_registry.json",
+    "Bhairav/folder_acl.json"
+  ],
+  "default_behavior": {
+    "links_in_reply": false,
+    "language": "hinglish",
+    "background_polling": false
+  }
+}

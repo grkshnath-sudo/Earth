@@ -1,12 +1,13 @@
 {
-  "scanned_at": 1797892396,
-  "dir_count": 8,
-  "file_count": 61,
+  "scanned_at": 1797934040,
+  "dir_count": 9,
+  "file_count": 72,
   "dirs": [
     "Bhairav",
     "Bhutnath",
     "Brhmaa",
     "Praneel",
+    "Radar",
     "Sunil_Owner",
     "Sync_Vault",
     "Sunil_Owner/MH12RP6378",
@@ -14,8 +15,12 @@
   ],
   "files": [
     {
+      "path": "Earth_capabilities_keep.json",
+      "bytes": 509
+    },
+    {
       "path": "Earth_main.py",
-      "bytes": 13341
+      "bytes": 14923
     },
     {
       "path": "HOW_TO_USE.md",
@@ -23,7 +28,7 @@
     },
     {
       "path": "chat_history.jsonl",
-      "bytes": 16902
+      "bytes": 34743
     },
     {
       "path": "earth_characters.json",
@@ -31,11 +36,11 @@
     },
     {
       "path": "earth_inventory.json",
-      "bytes": 4853
+      "bytes": 5659
     },
     {
       "path": "earth_memory.json",
-      "bytes": 9375
+      "bytes": 7385
     },
     {
       "path": "earth_roster.json",
@@ -222,6 +227,10 @@
       "bytes": 553
     },
     {
+      "path": "Bhairav/auto_registry.py",
+      "bytes": 1899
+    },
+    {
       "path": "Bhairav/bridge.py",
       "bytes": 2263
     },
@@ -235,7 +244,7 @@
     },
     {
       "path": "Bhairav/folder_acl.json",
-      "bytes": 1155
+      "bytes": 1281
     },
     {
       "path": "Bhairav/guard_router.py",
@@ -250,12 +259,48 @@
       "bytes": 3
     },
     {
+      "path": "Bhairav/modules_registry.json",
+      "bytes": 348
+    },
+    {
       "path": "Bhairav/muted_alerts.json",
       "bytes": 3
     },
     {
       "path": "Bhairav/outbox_from_brhmaa.json",
       "bytes": 0
+    },
+    {
+      "path": "Radar/digest.json",
+      "bytes": 7170
+    },
+    {
+      "path": "Radar/earth_hook.py",
+      "bytes": 2527
+    },
+    {
+      "path": "Radar/intent_resolver.py",
+      "bytes": 1938
+    },
+    {
+      "path": "Radar/loader.py",
+      "bytes": 836
+    },
+    {
+      "path": "Radar/manifest.json",
+      "bytes": 311
+    },
+    {
+      "path": "Radar/radar_client.py",
+      "bytes": 9243
+    },
+    {
+      "path": "Radar/seen_ids.json",
+      "bytes": 11828
+    },
+    {
+      "path": "Radar/watch_list.json",
+      "bytes": 509
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "name": "Radar",
+  "enabled": true,
+  "purpose": "On-demand RSS, DuckDuckGo, Wikipedia, X public links, aur rashifal (Hinglish digest)",
+  "entry": "radar_client.py",
+  "callable": "handle_user_request",
+  "acl": {
+    "read": ["Radar/", "Bhairav/"],
+    "write": ["Radar/"]
+  },
+  "on_demand_only": true
+}

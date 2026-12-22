@@ -69,6 +69,15 @@
         "Sync_Vault/",
         ".sync_state/"
       ]
+    },
+    "Radar": {
+      "read": [
+        "Radar/",
+        "Bhairav/"
+      ],
+      "write": [
+        "Radar/"
+      ]
     }
   },
   "locked_at": 1797886856

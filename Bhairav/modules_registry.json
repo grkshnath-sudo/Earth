@@ -1,0 +1,19 @@
+{
+  "updated_at": "2026-12-22T08:09:40.283737+00:00",
+  "modules": {
+    "Radar": {
+      "folder": "Radar/",
+      "entry": "radar_client.py",
+      "callable": "handle_user_request",
+      "enabled": true,
+      "approved": true,
+      "read": [
+        "Radar/",
+        "Bhairav/"
+      ],
+      "write": [
+        "Radar/"
+      ]
+    }
+  }
+}

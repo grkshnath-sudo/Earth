@@ -58,6 +58,20 @@ def _save(p: Path, data):
             pass
     p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
+
+import re as _re_guard
+def _sanitize_reply_for_user(user_text: str, reply_text: str) -> str:
+    txt = reply_text or ""
+    bad_claims = ("screen par dekho", "screen par nazar", "chupchaap screen", "shoes", "skin problem", "restaurant", "yahan apna summary", "background me process", "background mein process", "screen par la raha", "abhi nikal raha hoon", "thoda waqt laga", "ekdum quick update")
+    if any(b in txt.lower() for b in bad_claims):
+        txt = "Sach: live screen/UI mere paas nahi hai. Jo topic chahiye uska seedha summary bataoon?"
+    want_links = any(w in (user_text or "").lower() for w in ("link", "links", "url", "source", "srot"))
+    if not want_links:
+        txt = _re_guard.sub(r"https?://\S+", "", txt)
+        txt = _re_guard.sub(r"\(\s*\)", "", txt)
+        txt = _re_guard.sub(r"\n{3,}", "\n\n", txt).strip()
+    return txt
+
 def _append_chat_log(user_txt: str, reply_txt: str):
     rec = {"ts": int(time.time()), "iso": datetime.now().isoformat(timespec="seconds"), "u": user_txt, "e": reply_txt}
     with CHAT_LOG.open("a", encoding="utf-8") as f:
@@ -215,10 +229,33 @@ def _jarvis_next_step(low: str, inv: dict, state: str) -> str:
         return f"Next: {state}; {inv.get('file_count', 0)} files indexed. Pehle bhairav_backup approve karein."
     return ""
 
+# === RADAR_HOOK_V1 ===
+try:
+    from Radar.earth_hook import maybe_handle_on_demand as _radar_hook
+except Exception:
+    _radar_hook = None
+import re as _re_nolink
+def _force_no_links(user_text: str, text: str) -> str:
+    if not text:
+        return ""
+    want = any(k in (user_text or "").lower() for k in ("link", "links", "url", "source", "srot"))
+    if want:
+        return text
+    t = _re_nolink.sub(r"\(\s*https?://[^\s)]+\s*\)", "", text)
+    t = _re_nolink.sub(r"https?://\S+", "", t)
+    t = _re_nolink.sub(r"[ \t]{2,}", " ", t)
+    t = _re_nolink.sub(r"\n{3,}", "\n\n", t)
+    return t.strip()
+
 def handle_message(user_text: str, owner_name: str = "Sunil") -> str:
     env = load_env()
     inv = scan_earth_full()
     state = _bhairav_state()
+    if _radar_hook is not None:
+        _r = _radar_hook(user_text, state)
+        if _r:
+            return _r
+
     mem = _load(MEM_FILE, {"owner": owner_name, "identity": "Earth", "city": "Pune", "facts": {}, "turns": [], "corrections": [], "asked_questions": []})
     facts = mem.setdefault("facts", {})
     txt = (user_text or "").strip()

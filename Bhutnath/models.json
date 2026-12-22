@@ -8,10 +8,10 @@
       {
         "provider": "gemini",
         "model": "gemini-flash-lite-latest",
-        "rating": 10.0,
-        "fails": 0,
+        "rating": 9.15,
+        "fails": 1,
         "quarantined_until": 0,
-        "avg_ms": 4483
+        "avg_ms": 1374
       }
     ],
     "coding": [
@@ -72,7 +72,7 @@
       "category": "chat",
       "provider": "gemini",
       "model": "gemini-flash-lite-latest",
-      "ts": 1797892402
+      "ts": 1797934014
     }
   },
   "dormant_models": [
