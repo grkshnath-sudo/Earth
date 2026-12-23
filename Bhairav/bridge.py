@@ -58,3 +58,16 @@ def check_backup_gate() -> dict:
 
 def send_khushi_alert(file_rel: str, note: str = "verified") -> dict:
     return khushi_alert(file_rel, note)
+
+# BHAIRAV_PIPELINE_SYNC_V1
+def sync_earth_verdict_to_pipeline(rel_file: str, decision: str, khushi: bool = False) -> None:
+    p = Path(__file__).resolve().parent.parent / "Brhmaa" / "pipeline_state.json"
+    if not p.exists():
+        return
+    try:
+        st = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return
+    st["last_verdict"] = "khushi_alert" if khushi else decision
+    st["updated_at"] = str(int(time.time()))
+    p.write_text(json.dumps(st, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

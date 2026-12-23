@@ -1,0 +1,37 @@
+{
+  "order": [
+    "Bhairav/__init__.py",
+    "Bhairav/auto_registry.py",
+    "Bhairav/bridge.py",
+    "Bhairav/guard_router.py",
+    "Bhutnath/cli.py",
+    "Bhutnath/fallback_engine.py",
+    "Bhutnath/gateway.py",
+    "Bhutnath/model_scout.py",
+    "Bhutnath/rating_manager.py",
+    "Bhutnath/scheduler.py",
+    "Bhutnath/token_manager.py",
+    "Praneel/__init__.py",
+    "Praneel/jarvis_reality.py",
+    "Praneel/owner_reader.py",
+    "Praneel/praneel_core.py",
+    "Praneel/web_researcher.py",
+    "Radar/earth_hook.py",
+    "Radar/intent_resolver.py",
+    "Radar/loader.py",
+    "Radar/radar_client.py",
+    "Sync_Vault/cloud_brain_worker.py",
+    "Sync_Vault/git_worker.py",
+    "Sync_Vault/restore_earth.py",
+    "Sync_Vault/sync_guard.py",
+    "Earth_main.py",
+    "telegram_postman.py"
+  ],
+  "completed": [
+    "Bhairav/__init__.py",
+    "Bhairav/auto_registry.py",
+    "Bhairav/bridge.py",
+    "Bhairav/guard_router.py"
+  ],
+  "active_file": null
+}

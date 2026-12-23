@@ -1,0 +1,10 @@
+{
+  "id": "prop_Bhairav_guard_router.py_1798016638",
+  "file": "Bhairav/guard_router.py",
+  "is_entry_last": false,
+  "line_count": 196,
+  "plan": "Keep behavior identical; isolate helper boundaries, tighten error handling, and verify AST/compile.",
+  "study_hint": "Studied clean AST & small-function invariants.",
+  "status": "awaiting_earth_via_bhairav",
+  "ts": "2026-12-23T14:33:58"
+}

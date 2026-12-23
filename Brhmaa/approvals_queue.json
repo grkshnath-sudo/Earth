@@ -1,1 +1,13 @@
-{"pending": [], "approved": [], "deferred_naa": []}
+{
+  "pending": [],
+  "approved": [
+    "Radar/intent_resolver.py",
+    "Bhairav/init.py",
+    "Bhairav/auto_registry.py",
+    "Bhairav/bridge.py",
+    "Bhairav/guard_router.py"
+  ],
+  "deferred_naa": [
+    "Bhairav/guard_router.py"
+  ]
+}

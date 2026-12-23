@@ -15,5 +15,100 @@
         "Sync_Vault"
       ]
     }
+  },
+  {
+    "ts": 1798013608,
+    "from": "Bhairav",
+    "to": "Brhmaa",
+    "kind": "retry_fix_approved",
+    "data": {
+      "file": "Bhairav/auto_registry.py",
+      "feedback": "Earth approved retry"
+    }
+  },
+  {
+    "ts": 1798013608,
+    "from": "Bhairav",
+    "to": "Brhmaa",
+    "kind": "earth_decision",
+    "data": {
+      "file": "Bhairav/auto_registry.py",
+      "action": "retry",
+      "decision": "haan"
+    }
+  },
+  {
+    "ts": 1798013624,
+    "from": "Bhairav",
+    "to": "Earth",
+    "kind": "backup_completed",
+    "data": {
+      "snapshot": "/data/data/com.termux/files/home/Earth/bhairav_backup/snapshot_1798013624_init",
+      "files": 82
+    }
+  },
+  {
+    "ts": 1798013624,
+    "from": "Bhairav",
+    "to": "Brhmaa",
+    "kind": "earth_decision",
+    "data": {
+      "file": "Bhairav/auto_registry.py",
+      "action": "initial_backup",
+      "decision": "haan"
+    }
+  },
+  {
+    "ts": 1798016622,
+    "from": "Bhairav",
+    "to": "Brhmaa",
+    "kind": "retry_fix_approved",
+    "data": {
+      "file": "Bhairav/bridge.py",
+      "feedback": "Earth approved retry"
+    }
+  },
+  {
+    "ts": 1798016622,
+    "from": "Bhairav",
+    "to": "Brhmaa",
+    "kind": "earth_decision",
+    "data": {
+      "file": "Bhairav/bridge.py",
+      "action": "retry",
+      "decision": "haan"
+    }
+  },
+  {
+    "ts": 1798017838,
+    "from": "Bhairav",
+    "to": "Brhmaa",
+    "kind": "retry_fix_approved",
+    "data": {
+      "file": "Bhairav/guard_router.py",
+      "feedback": "Earth approved retry"
+    }
+  },
+  {
+    "ts": 1798017838,
+    "from": "Bhairav",
+    "to": "Brhmaa",
+    "kind": "earth_decision",
+    "data": {
+      "file": "Bhairav/guard_router.py",
+      "action": "retry",
+      "decision": "haan"
+    }
+  },
+  {
+    "ts": 1798020112,
+    "from": "Bhairav",
+    "to": "Brhmaa",
+    "kind": "earth_decision",
+    "data": {
+      "file": "Bhairav/guard_router.py",
+      "action": "retry",
+      "decision": "na"
+    }
   }
 ]

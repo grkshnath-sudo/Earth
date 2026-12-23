@@ -1,0 +1,22 @@
+[
+  {
+    "ts": "2026-12-22T17:13:39",
+    "source": "telegram_earth_bhairav",
+    "proposal_id": "prop_1797938785",
+    "file": "Radar/intent_resolver.py",
+    "decision": "approved_by_bhairav",
+    "brhmaa_status": "ready_for_bounded_task"
+  },
+  {
+    "ts": "2026-12-22T22:49:41",
+    "source": "earth_to_bhairav",
+    "file": "Bhairav/init.py",
+    "decision": "approved_by_bhairav"
+  },
+  {
+    "ts": "2026-12-23T14:53:58",
+    "source": "earth_to_bhairav",
+    "file": "Bhairav/guard_router.py",
+    "decision": "approved_by_bhairav"
+  }
+]

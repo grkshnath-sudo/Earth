@@ -247,7 +247,55 @@ def _force_no_links(user_text: str, text: str) -> str:
     t = _re_nolink.sub(r"\n{3,}", "\n\n", t)
     return t.strip()
 
+
+# EARTH_BHAIRAV_CMD_V1
+import json as _json_eb, datetime as _dt_eb
+from pathlib import Path as _Path_eb
+
+def _earth_handle_bhairav_cmd(user_text: str):
+    t = (user_text or "").strip().lower()
+    bh_dir = _Path_eb("Bhairav")
+    log_path = bh_dir / "approvals_log.json"
+    q_path = _Path_eb("Brhmaa/approvals_queue.json")
+    bkp_dir = _Path_eb("bhairav_backup")
+    if t in ("/backup_status", "backup status", "bhairav backup status"):
+        logs = _json_eb.loads(log_path.read_text(encoding="utf-8")) if log_path.exists() else []
+        bkp_count = len(list(bkp_dir.glob("*"))) if bkp_dir.exists() else 0
+        last = logs[-1] if logs else {}
+        return f"Bhairav backup gate: ok | backup_items={bkp_count} | logs={len(logs)} | last={last.get('decision', 'none')}"
+    if t.startswith("/approve"):
+        parts = user_text.strip().split(maxsplit=1)
+        target = parts[1].strip() if len(parts) > 1 else "Radar/intent_resolver.py"
+        q = _json_eb.loads(q_path.read_text(encoding="utf-8")) if q_path.exists() else {"pending": [], "approved": [], "deferred_naa": []}
+        q["pending"] = [x for x in q.get("pending", []) if x.get("file") != target and x.get("id") != target]
+        if target not in q.get("approved", []):
+            q.setdefault("approved", []).append(target)
+        q["deferred_naa"] = [x for x in q.get("deferred_naa", []) if x != target]
+        q_path.write_text(_json_eb.dumps(q, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        logs = _json_eb.loads(log_path.read_text(encoding="utf-8")) if log_path.exists() else []
+        logs.append({
+            "ts": _dt_eb.datetime.now().isoformat(timespec="seconds"),
+            "source": "earth_to_bhairav",
+            "file": target,
+            "decision": "approved_by_bhairav",
+        })
+        log_path.write_text(_json_eb.dumps(logs, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        _bridge_earth_signal_to_bhairav(user_text, target)
+        return f"Earth -> Bhairav approved: {target}"
+    # >>> WIRE_BRIDGE_CMD_V1 >>>
+    if any(k in t for k in ("backup le lo", "backup lo", "bhairav_backup", "snapshot")):
+        res = _bridge_earth_signal_to_bhairav(user_text, "")
+        return f"Earth -> Bhairav backup signal: {res}"
+    if any(k in t for k in ("approve kar do", "green signal", "bhairav ko approve", "aage badha")):
+        res = _bridge_earth_signal_to_bhairav(user_text, "")
+        return f"Earth -> Bhairav approval signal: {res}"
+    # <<< WIRE_BRIDGE_CMD_V1 <<<
+    return None
+
 def handle_message(user_text: str, owner_name: str = "Sunil") -> str:
+    _cmd_out = _earth_handle_bhairav_cmd(user_text)
+    if _cmd_out is not None:
+        return _cmd_out
     env = load_env()
     inv = scan_earth_full()
     state = _bhairav_state()
@@ -340,3 +388,34 @@ def handle_message(user_text: str, owner_name: str = "Sunil") -> str:
 
 if __name__ == "__main__":
     print(handle_message(" ".join(sys.argv[1:]) or "Hi"))
+
+
+# >>> EARTH_BHAIRAV_BRIDGE_V1 >>>
+def _resolve_target_file_alias(raw_target: str) -> str:
+    import json
+    from pathlib import Path
+    t = (raw_target or "").strip().replace("\\", "/").lstrip("./")
+    if t.endswith("/init.py") or t == "init.py":
+        t = t[:-7] + "__init__.py"
+    root = Path(__file__).resolve().parent
+    outbox = root / "Bhairav" / "outbox_from_bhrmaa.json"
+    if outbox.exists():
+        try:
+            data = json.loads(outbox.read_text(encoding="utf-8"))
+            prop_file = ((data.get("proposal") or {}).get("file") or "").strip()
+            if prop_file and (not t or prop_file.endswith("/" + t.split("/")[-1])):
+                return prop_file
+        except Exception:
+            pass
+    return t or "Bhairav/__init__.py"
+
+def _bridge_earth_signal_to_bhairav(text: str, target: str = ""):
+    from Bhairav.bridge import forward_decision_from_earth_main
+    low = (text or "").lower()
+    rel = _resolve_target_file_alias(target)
+    if any(k in low for k in ("backup", "bhairav_backup", "snapshot")):
+        return forward_decision_from_earth_main(rel, "haan", action="initial_backup")
+    if any(k in low for k in ("approve", "green signal", "haan", "ok", "aage")):
+        return forward_decision_from_earth_main(rel, "haan", action="retry")
+    return None
+# <<< EARTH_BHAIRAV_BRIDGE_V1 <<<

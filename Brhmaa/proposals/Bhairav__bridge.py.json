@@ -1,0 +1,10 @@
+{
+  "id": "prop_Bhairav_bridge.py_1798013629",
+  "file": "Bhairav/bridge.py",
+  "is_entry_last": false,
+  "line_count": 73,
+  "plan": "Keep behavior identical; isolate helper boundaries, tighten error handling, and verify AST/compile.",
+  "study_hint": "Studied clean AST & small-function invariants.",
+  "status": "awaiting_earth_via_bhairav",
+  "ts": "2026-12-23T13:43:49"
+}

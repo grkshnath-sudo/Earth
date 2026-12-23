@@ -1,7 +1,7 @@
 {
-  "scanned_at": 1797934040,
-  "dir_count": 9,
-  "file_count": 72,
+  "scanned_at": 1798019282,
+  "dir_count": 12,
+  "file_count": 91,
   "dirs": [
     "Bhairav",
     "Bhutnath",
@@ -11,7 +11,10 @@
     "Sunil_Owner",
     "Sync_Vault",
     "Sunil_Owner/MH12RP6378",
-    "Sunil_Owner/Personal_items"
+    "Sunil_Owner/Personal_items",
+    "Brhmaa/candidates",
+    "Brhmaa/proposals",
+    "Brhmaa/candidates/Bhairav"
   ],
   "files": [
     {
@@ -20,7 +23,15 @@
     },
     {
       "path": "Earth_main.py",
-      "bytes": 14923
+      "bytes": 18900
+    },
+    {
+      "path": "Earth_main.py.bak.1798012614",
+      "bytes": 17006
+    },
+    {
+      "path": "Earth_main.py.bak.1798013475",
+      "bytes": 18350
     },
     {
       "path": "HOW_TO_USE.md",
@@ -28,7 +39,7 @@
     },
     {
       "path": "chat_history.jsonl",
-      "bytes": 34743
+      "bytes": 58560
     },
     {
       "path": "earth_characters.json",
@@ -36,11 +47,11 @@
     },
     {
       "path": "earth_inventory.json",
-      "bytes": 5659
+      "bytes": 7378
     },
     {
       "path": "earth_memory.json",
-      "bytes": 7385
+      "bytes": 10119
     },
     {
       "path": "earth_roster.json",
@@ -76,7 +87,7 @@
     },
     {
       "path": "Bhutnath/models.json",
-      "bytes": 2851
+      "bytes": 2850
     },
     {
       "path": "Bhutnath/models.json.bak",
@@ -156,7 +167,7 @@
     },
     {
       "path": "Brhmaa/approvals_queue.json",
-      "bytes": 52
+      "bytes": 205
     },
     {
       "path": "Brhmaa/brahma_core.py",
@@ -164,23 +175,39 @@
     },
     {
       "path": "Brhmaa/brahma_memory.json",
-      "bytes": 81
+      "bytes": 391
     },
     {
       "path": "Brhmaa/brahma_worker.py",
-      "bytes": 1400
+      "bytes": 2271
     },
     {
       "path": "Brhmaa/coding_research_log.json",
-      "bytes": 0
+      "bytes": 19847
+    },
+    {
+      "path": "Brhmaa/continuous_pipeline.py",
+      "bytes": 6736
+    },
+    {
+      "path": "Brhmaa/continuous_pipeline.py.bak.1798016340",
+      "bytes": 6447
     },
     {
       "path": "Brhmaa/earth_scanner.py",
       "bytes": 1801
     },
     {
+      "path": "Brhmaa/file_backlog.json",
+      "bytes": 959
+    },
+    {
       "path": "Brhmaa/handoff_bhairav.py",
       "bytes": 1147
+    },
+    {
+      "path": "Brhmaa/pipeline_state.json",
+      "bytes": 993
     },
     {
       "path": "Brhmaa/proposal_engine.py",
@@ -201,6 +228,42 @@
     {
       "path": "Brhmaa/world_graph.json",
       "bytes": 10147
+    },
+    {
+      "path": "Brhmaa/proposals/Bhairav____init__.py.json",
+      "bytes": 381
+    },
+    {
+      "path": "Brhmaa/proposals/Bhairav__auto_registry.py.json",
+      "bytes": 391
+    },
+    {
+      "path": "Brhmaa/proposals/Bhairav__bridge.py.json",
+      "bytes": 377
+    },
+    {
+      "path": "Brhmaa/proposals/Bhairav__guard_router.py.json",
+      "bytes": 390
+    },
+    {
+      "path": "Brhmaa/proposals/Bhutnath__cli.py.json",
+      "bytes": 372
+    },
+    {
+      "path": "Brhmaa/candidates/Bhairav/__init__.py",
+      "bytes": 607
+    },
+    {
+      "path": "Brhmaa/candidates/Bhairav/auto_registry.py",
+      "bytes": 2033
+    },
+    {
+      "path": "Brhmaa/candidates/Bhairav/bridge.py",
+      "bytes": 2939
+    },
+    {
+      "path": "Brhmaa/candidates/Bhairav/guard_router.py",
+      "bytes": 9124
     },
     {
       "path": "Praneel/__init__.py",
@@ -227,20 +290,28 @@
       "bytes": 553
     },
     {
+      "path": "Bhairav/approvals_log.json",
+      "bytes": 546
+    },
+    {
       "path": "Bhairav/auto_registry.py",
       "bytes": 1899
     },
     {
+      "path": "Bhairav/better_than_old_gate.py",
+      "bytes": 2295
+    },
+    {
       "path": "Bhairav/bridge.py",
-      "bytes": 2263
+      "bytes": 2805
     },
     {
       "path": "Bhairav/bus_events.json",
-      "bytes": 287
+      "bytes": 2020
     },
     {
       "path": "Bhairav/decisions_log.json",
-      "bytes": 0
+      "bytes": 2427
     },
     {
       "path": "Bhairav/folder_acl.json",
@@ -248,7 +319,11 @@
     },
     {
       "path": "Bhairav/guard_router.py",
-      "bytes": 8990
+      "bytes": 9124
+    },
+    {
+      "path": "Bhairav/last_gate_report.json",
+      "bytes": 308
     },
     {
       "path": "Bhairav/locked_files.json",
@@ -267,12 +342,16 @@
       "bytes": 3
     },
     {
+      "path": "Bhairav/outbox_from_bhrmaa.json",
+      "bytes": 450
+    },
+    {
       "path": "Bhairav/outbox_from_brhmaa.json",
-      "bytes": 0
+      "bytes": 197
     },
     {
       "path": "Radar/digest.json",
-      "bytes": 7170
+      "bytes": 851
     },
     {
       "path": "Radar/earth_hook.py",
@@ -296,7 +375,7 @@
     },
     {
       "path": "Radar/seen_ids.json",
-      "bytes": 11828
+      "bytes": 19932
     },
     {
       "path": "Radar/watch_list.json",

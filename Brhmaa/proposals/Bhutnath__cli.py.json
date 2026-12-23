@@ -1,0 +1,10 @@
+{
+  "id": "prop_Bhutnath_cli.py_1798017853",
+  "file": "Bhutnath/cli.py",
+  "is_entry_last": false,
+  "line_count": 4,
+  "plan": "Keep behavior identical; isolate helper boundaries, tighten error handling, and verify AST/compile.",
+  "study_hint": "Studied clean AST & small-function invariants.",
+  "status": "awaiting_earth_via_bhairav",
+  "ts": "2026-12-23T14:54:13"
+}
