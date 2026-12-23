@@ -1,0 +1,18 @@
+{
+  "ts": 1798019860,
+  "file": "Bhairav/guard_router.py",
+  "compile_ok": true,
+  "better_than_old": true,
+  "install_allowed": true,
+  "orig": {
+    "bytes": 9124,
+    "code_lines": 177,
+    "funcs": 17
+  },
+  "candidate": {
+    "bytes": 9124,
+    "code_lines": 177,
+    "funcs": 17
+  },
+  "reasons": []
+}
