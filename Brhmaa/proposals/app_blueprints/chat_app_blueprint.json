@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-26T08:57:37.831759+00:00",
+  "from": "Brhmaa",
+  "to": "Bhairav",
+  "kind": "chat_app",
+  "owner_note": "blueprint chat",
+  "proposal_only": true,
+  "requires_owner_approval": true,
+  "name": "Messaging / Chat Blueprint",
+  "modules": [
+    "identity_keys",
+    "message_queue",
+    "media_thumb_pipeline",
+    "delivery_receipts",
+    "abuse_filter"
+  ],
+  "safety_gates": [
+    "pii_redaction",
+    "webhook_signature_check",
+    "spam_backoff"
+  ]
+}

@@ -7,6 +7,8 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from Bhutnath.gateway import ask
+from earth_digest_helper import format_earth_status_line
+from earth_jarvis_reply import jarvis_reply
 from Bhutnath.token_manager import load_env
 try:
     from Bhairav.guard_router import enforce_scope, init_first_run_acl
@@ -296,6 +298,13 @@ def handle_message(user_text: str, owner_name: str = "Sunil") -> str:
     _cmd_out = _earth_handle_bhairav_cmd(user_text)
     if _cmd_out is not None:
         return _cmd_out
+    # --- JARVIS_TEXT_HOOK ---
+    try:
+        _j_out = jarvis_reply(user_text, owner_name=owner_name)
+        if _j_out:
+            return _j_out
+    except Exception:
+        pass
     env = load_env()
     inv = scan_earth_full()
     state = _bhairav_state()

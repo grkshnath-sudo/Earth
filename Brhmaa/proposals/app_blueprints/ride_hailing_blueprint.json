@@ -1,0 +1,22 @@
+{
+  "ts": "2026-12-26T08:57:19.619128+00:00",
+  "from": "Brhmaa",
+  "to": "Bhairav",
+  "kind": "ride_hailing",
+  "owner_note": "blueprint ride",
+  "proposal_only": true,
+  "requires_owner_approval": true,
+  "name": "Ride-Hailing Blueprint (Ola/Uber/Rapido style)",
+  "modules": [
+    "auth_otp",
+    "geo_matching",
+    "fare_estimator",
+    "trip_state_machine",
+    "sos_audit"
+  ],
+  "safety_gates": [
+    "no_raw_secrets_in_repo",
+    "rate_limit_dispatch",
+    "owner_approval_for_payments"
+  ]
+}

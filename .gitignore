@@ -17,3 +17,8 @@ Bhairav/decisions_log.json
 Bhairav/locked_files.json
 Bhairav/outbox_from_brhmaa.json
 Brhmaa/coding_research_log.json
+neon_backup/
+.earth_guardian.lock
+earth_guardian_state.json
+Bhairav/outbox_from_earth.json
+Bhairav/telegram_alert_queue.json

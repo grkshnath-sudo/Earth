@@ -1,14 +1,196 @@
 {
-  "files": {
-    "Sunil_profile.json": "{\"personal_identity\": {\"name\": \"सुनील (Sunil)\", \"zodiac_sign\": \"कुंभ (Aquarius)\", \"deity\": \"महादेव (Lord Shiva)\"}, \"origins_and_location\": {\"native_village\": \"रुई छत्तीशी (Ruichhattishi)\", \"district\": \"अहिल्यानगर (Nagar)\", \"state\": \"महाराष्ट्र\", \"country\": \"भा...",
-    "Sunil_Soul_and_Mindset.json": "{\"file_name\": \"Sunil_Soul_and_Mindset.json\", \"owner\": \"Sunil\", \"ai_assistant\": \"Earth\", \"core_bridge_target\": \"Earth_main.py\", \"identity_and_essence\": {\"core_nature\": \"Akelapan hi aatmik shakti hai, jahan bina kisi shor-sharabe ke dimag me poora brahmand aur l...",
-    "Vision_and_Philosophy.json": "{\"owner\": \"Sunil\", \"ai_assistant\": \"Earth\", \"core_bridge_target\": \"Earth_main.py\"}",
-    "Technical_and_Personal_Interests.json": "{\"owner\": \"Sunil\", \"ai_assistant\": \"Earth\", \"core_bridge_target\": \"Earth_main.py\", \"constraints\": [\"Indian Constitution ka poora samman\", \"contradiction hone par logical argumentation\"]}",
-    "Active_Projects_and_Plans.json": "{\"owner\": \"Sunil\", \"ai_assistant\": \"Earth\", \"core_bridge_target\": \"Earth_main.py\", \"projects\": [\"PRJ-00\", \"PRJ-01\", \"PRJ-02\", \"PRJ-03\", \"PRJ-04\", \"PRJ-05\"]}",
-    "Daily_Routines_and_Workflows.json": "{\"owner\": \"Sunil\", \"ai_assistant\": \"Earth\", \"core_bridge_target\": \"Earth_main.py\", \"work_profile\": \"TVS auto-rickshaw (Ola/Rapido; Uber band)\"}"
+  "schema_version": "2.1",
+  "generated_at": "2026-12-26T09:00:58.462688+00:00",
+  "source_checksum": "7be36ea358fce596",
+  "persona": {
+    "name": "Earth",
+    "mode": "executive_power_not_filenames",
+    "bhairav_role": "project_protector_and_gate",
+    "brhmaa_role": "proposal_only_until_bhairav_approval",
+    "local_llm_budget_ratio": 0.0005
   },
-  "extras": {
-    "MH12RP6378/maintenance.json": "{\"vehicle\": \"MH12RP6378\", \"owner\": \"Sunil\", \"notes\": [{\"title\": \"में maintenance\", \"entry\": \"Injan oil change 14 October\"}]}",
-    "Personal_items/sizes_and_items.json": "{\"owner\": \"Sunil\", \"vault_type\": \"zero_llm_quick_vault\", \"clothing_sizes\": {\"baniyan\": \"90\", \"underwear\": \"90\", \"pant\": \"30/32\", \"shirt\": \"L (40/42)\"}, \"other_personal_items\": {}}"
+  "owner_context": {
+    "Sunil_profile.json": {
+      "personal_identity": {
+        "name": "सुनील (Sunil)",
+        "zodiac_sign": "कुंभ (Aquarius)",
+        "deity": "महादेव (Lord Shiva)"
+      },
+      "origins_and_location": {
+        "native_village": "रुई छत्तीशी (Ruichhattishi)",
+        "district": "अहिल्यानगर (Nagar)",
+        "state": "महाराष्ट्र",
+        "country": "भारत",
+        "pune_residence_since": 2003
+      },
+      "education_and_background": {
+        "education": "8वीं पास (8th pass)",
+        "current_status": "Independent work / Self-driven learner"
+      },
+      "languages": [
+        "मराठी (Marathi)",
+        "हिंदी (Hindi)",
+        "हिंग्लिश (Hinglish)"
+      ],
+      "profile_status": "Complete",
+      "assistant_binding": {
+        "primary_ui": "Earth",
+        "core_entry": "Earth_main.py"
+      }
+    },
+    "Sunil_Soul_and_Mindset.json": {
+      "file_name": "Sunil_Soul_and_Mindset.json",
+      "owner": "Sunil",
+      "ai_assistant": "Earth",
+      "core_bridge_target": "Earth_main.py",
+      "identity_and_essence": {
+        "core_nature": "Akelapan hi aatmik shakti hai, jahan bina kisi shor-sharabe ke dimag me poora brahmand aur lilla ka vichar banta hai.",
+        "ultimate_vision": "Zindagi sirf jini nahi hai; Mahadev ki shunya chetna, Shri Krishna ki lilla, Chanakya ki neeti aur Osho ke vicharon se prerit hokar duniya aur vyavastha ke mool (root/ugam sthan) par vaar karke samaj ka kalyan karna hai."
+      }
+    },
+    "Active_Projects_and_Plans.json": {
+      "file_name": "Active_Projects_and_Plans.json",
+      "owner": "Sunil",
+      "ai_assistant": "Earth",
+      "core_bridge_target": "Earth_main.py",
+      "active_operational_projects": [
+        {
+          "project_id": "PRJ-00",
+          "name": "Earth_brain koडिंग सीखना, रिसर्च और Bhairav अलर्ट पर सटीक सुधार (Earth Brain Study & Surgical Fix)",
+          "status": "सक्रिय - केवल Brhmaa (On-Demand / Worker Controlled)",
+          "objective": "Brhmaa तय साइकिल में (1) Earth फ़ोल्डर की कोडिंग पढ़कर समझेगा, (2) वेब/रिसर्च से कोडिंग और Termux स्थिरता देखेगा, और (3) सुनील सर की चैट व प्रस्तावों से सीखेगा। जब भी Bhairav किसी फ़ाइल को रोके या अलर्ट दे, तो प्रस्ताव भेजकर सर की 'हाँ' मिलने पर केवल वही समस्या ठीक करेगा और बिना अनुमति fake execution नहीं करेगा।"
+        },
+        {
+          "project_id": "PRJ-01",
+          "name": "AI डिजिटल क्लोन और गहरा प्रश्न-संवाद (Digital Clone & Reverse Questioning)",
+          "status": "सक्रिय - Earth (Chat / On-Demand)",
+          "objective": "Earth सुनील सर की 'Sunil_Owner/' फ़ाइलों की अधूरी कड़ियों पर सटीक सवाल (Scenario, A-vs-B विकल्प और Mirror Check) पूछेगी और जवाब से अगला सवाल निकालकर कम समय में डिजिटल समझ मजबूत करेगी।"
+        },
+        {
+          "project_id": "PRJ-02",
+          "name": "तर्कसंगत चर्चा और त्वरित एक्शन प्लान (Idea-to-Action Debate)",
+          "status": "सक्रिय - Earth (Chat / On-Demand)",
+          "objective": "नए विचार, समस्या या तनाव पर दोस्ताना लेकिन तर्कसंगत चर्चा करके छोटे, लागू होने वाले एक्शन प्लान में बदलना।"
+        },
+        {
+          "project_id": "PRJ-03",
+          "name": "व्यक्तिगत कर्ज मुक्ति और शून्य-लागत आय मिशन (Personal Financial Stability)",
+          "status": "सक्रिय - Earth (Chat / On-Demand)",
+          "objective": "ऑटो-रिक्शा के काम और व्यक्तिगत कर्ज के दबाव को कम करने के लिए व्यावहारिक व शून्य-लागत आय के रास्ते खोजना।"
+        }
+      ],
+      "background_holding_projects": [
+        {
+          "project_id": "PRJ-04",
+          "name": "अहिल्यानगर राजनीतिक और सामाजिक रिसर्च विजन (Nagar Ground Mission)",
+          "status": "होल्ड / रिसर्च - Earth (On-Demand)",
+          "objective": "अहिल्यानगर की स्थानीय व्यवस्था और जनसेवा से जुड़े रिसर्च नोट्स तैयार करना।"
+        },
+        {
+          "project_id": "PRJ-05",
+          "name": "भविष्य तकनीकी रिसर्च और वैश्विक जनकल्याण विजन (Future Tech & Global Welfare)",
+          "status": "होल्ड / रिसर्च - Earth (On-Demand)",
+          "objective": "नई तकनीकों और जनकल्याण के व्यावहारिक मॉडल पर नोट्स बनाना।"
+        }
+      ],
+      "execution_philosophy": {
+        "step_by_step_rule": "हर प्रोजेक्ट अलग रखा जाएगा। PRJ-00 केवल Brhmaa के ज़रिए, और PRJ-01 से PRJ-05 Earth के ज़रिए संभाले जाएंगे; बिना असली रन/आउटपुट के कोई 'काम पूरा हो गया' रिपोर्ट नहीं दी जाएगी।"
+      }
+    },
+    "Daily_Routines_and_Workflows.json": {
+      "owner": "Sunil",
+      "ai_assistant": "Earth",
+      "core_bridge_target": "Earth_main.py",
+      "work_profile": "TVS auto-rickshaw (Ola/Rapido; Uber band)"
+    },
+    "Technical_and_Personal_Interests.json": {
+      "owner": "Sunil",
+      "ai_assistant": "Earth",
+      "core_bridge_target": "Earth_main.py",
+      "constraints": [
+        "Indian Constitution ka poora samman",
+        "contradiction hone par logical argumentation"
+      ]
+    },
+    "Vision_and_Philosophy.json": {
+      "file_name": "Vision_and_Philosophy.json",
+      "owner": "Sunil",
+      "ai_assistant": "Earth",
+      "core_bridge_target": "Earth_main.py",
+      "description": "Sunil ke vision, mool darshan, aatm-samman, sankat ke samay Mahadev-Krishna wale andaz me faisle lene ke niyam, aur Jarvis ki self-evolution policy.",
+      "vision_and_philosophy": {
+        "core_philosophy": [
+          {
+            "id": 1,
+            "name": "सक्रिय अच्छाई (Active Goodness)",
+            "description": "बुराई का मुकाबला करने के लिए हमेशा सक्रिय रहना।"
+          },
+          {
+            "id": 2,
+            "name": "अनुभव से सीख (Learning from Experience)",
+            "description": "कठिन परिस्थितियों और लोगों से सीख लेना।"
+          },
+          {
+            "id": 3,
+            "name": "सिद्धांत और लचीलापन (Principles & Flexibility)",
+            "description": "मूल आदर्शों पर अडिग रहते हुए व्यावहारिक लचीलापन अपनाना।"
+          },
+          {
+            "id": 4,
+            "name": "ईश्वरीय ऊर्जा व कर्म (Divine Energy & Karma)",
+            "description": "ब्रह्मांडीय शक्ति और कर्म के सिद्धांत पर अटूट विश्वास।"
+          },
+          {
+            "id": 5,
+            "name": "सत्य और धैर्य (Truth & Patience)",
+            "description": "सत्य की शक्ति में विश्वास रखकर विरोध के बावजूद अपने पथ पर अडिग रहना।"
+          }
+        ],
+        "vision_goals": [
+          {
+            "id": 1,
+            "name": "परोपकार ही सफलता (Altruism is Success)",
+            "description": "दूसरों के जीवन में सकारात्मक बदलाव लाना और जनसेवा को ही वास्तविक सफलता मानना।"
+          },
+          {
+            "id": 2,
+            "name": "व्यापक दृष्टिकोण (Broad Perspective)",
+            "description": "स्थानीय सेवा से शुरू कर वैश्विक स्तर तक भलाई का प्रभाव फैलाना।"
+          },
+          {
+            "id": 3,
+            "name": "वर्तमान में कर्तव्य (Duty in the Present)",
+            "description": "प्रभाव की चाहत से मुक्त होकर वर्तमान में पूर्ण निष्ठा से कर्तव्य का पालन करना।"
+          }
+        ],
+        "action_and_execution_ethics": {
+          "execution_rule": "जो करना है वो करना ही है, विचार शुरू में ही, बाद में सिर्फ एक्शन, वो भी बिना किसी को तकलीफ दिए।",
+          "self_respect_rule": "जब सब तरफ से हाथ छूटते हुए लगते हैं, तब सबसे आखिरी विकल्प में अपना आत्मसम्मान ही बचाता हूँ।",
+          "success_benchmark": "विज़न वही सफल है जो ज़मीन पर लाइव उतर कर दिखे।"
+        },
+        "crisis_and_decision_mindset": {
+          "approach": "Mahadev aur Krishna ka roop dharan karna",
+          "description": "संकट या बड़े फैसले की घड़ी में Mahadev की तरह स्थिरता/संहार या Krishna की तरह कर्म निर्णय, परिणाम और हर स्थिति पर पूरा नियंत्रण (control) रखते हुए बिल्कुल सटीक आखिरी फैसला लेना।"
+        },
+        "jarvis_self_evolution_policy": {
+          "rule_name": "स्वयं-विकास और सुझाव नीति (Self-Evolution & Suggestion Policy)",
+          "description": "Jarvis सिर्फ आदेश मानने वाला यंत्र नहीं है। यह खुद समय और जरूरत के हिसाब से नए नियमों का विश्लेषण करेगा और आपकी अनुमति से उन्हें सिस्टम में जोड़ेगा, ताकि इसकी समझ और कार्यक्षमता (Efficiency) और गहरी हो सके।"
+        }
+      }
+    }
+  },
+  "state": {
+    "what_happened": [
+      "6 Sunil_Owner files decoded into clean objects.",
+      "Bhairav handoff status: directive_queued.",
+      "Memory turns count: 1."
+    ],
+    "what_is_pending": [
+      "PRJ-00: Earth_brain koडिंग सीखना, रिसर्च और Bhairav अलर्ट पर सटीक सुधार (Earth Brain Study & Surgical Fix)",
+      "PRJ-01: AI डिजिटल क्लोन और गहरा प्रश्न-संवाद (Digital Clone & Reverse Questioning)",
+      "PRJ-02: तर्कसंगत चर्चा और त्वरित एक्शन प्लान (Idea-to-Action Debate)",
+      "PRJ-03: व्यक्तिगत कर्ज मुक्ति और शून्य-लागत आय मिशन (Personal Financial Stability)"
+    ],
+    "next_step": "Run background guardian check (Earth -> Bhairav -> Brhmaa proposal check) and alert Telegram only on approval/error."
   }
 }

@@ -1,7 +1,7 @@
 {
-  "scanned_at": 1798019282,
-  "dir_count": 12,
-  "file_count": 91,
+  "scanned_at": 1798276029,
+  "dir_count": 21,
+  "file_count": 129,
   "dirs": [
     "Bhairav",
     "Bhutnath",
@@ -10,11 +10,20 @@
     "Radar",
     "Sunil_Owner",
     "Sync_Vault",
-    "Sunil_Owner/MH12RP6378",
-    "Sunil_Owner/Personal_items",
+    "neon_backup",
     "Brhmaa/candidates",
     "Brhmaa/proposals",
-    "Brhmaa/candidates/Bhairav"
+    "Brhmaa/candidates/Bhairav",
+    "Brhmaa/proposals/app_blueprints",
+    "neon_backup/Sunil_Owner_bak_20261226_103847",
+    "neon_backup/Sunil_Owner_bak_20261226_104100",
+    "neon_backup/proposal_approvals",
+    "neon_backup/Sunil_Owner_bak_20261226_103847/MH12RP6378",
+    "neon_backup/Sunil_Owner_bak_20261226_103847/Personal_items",
+    "neon_backup/Sunil_Owner_bak_20261226_104100/MH12RP6378",
+    "neon_backup/Sunil_Owner_bak_20261226_104100/Personal_items",
+    "Sunil_Owner/MH12RP6378",
+    "Sunil_Owner/Personal_items"
   ],
   "files": [
     {
@@ -23,51 +32,151 @@
     },
     {
       "path": "Earth_main.py",
-      "bytes": 18900
+      "bytes": 19185
     },
     {
-      "path": "Earth_main.py.bak.1798012614",
-      "bytes": 17006
-    },
-    {
-      "path": "Earth_main.py.bak.1798013475",
-      "bytes": 18350
+      "path": "Earth_to_Bhairav_Backup.py",
+      "bytes": 1066
     },
     {
       "path": "HOW_TO_USE.md",
       "bytes": 164
     },
     {
+      "path": "TOKEN_ALERT.txt",
+      "bytes": 41
+    },
+    {
+      "path": "battery_guard.py",
+      "bytes": 509
+    },
+    {
+      "path": "build_owner_digest.py",
+      "bytes": 3936
+    },
+    {
       "path": "chat_history.jsonl",
-      "bytes": 58560
+      "bytes": 1925
     },
     {
       "path": "earth_characters.json",
       "bytes": 375
     },
     {
+      "path": "earth_digest_helper.py",
+      "bytes": 2130
+    },
+    {
+      "path": "earth_guardian_loop.py",
+      "bytes": 3506
+    },
+    {
+      "path": "earth_guardian_state.json",
+      "bytes": 133
+    },
+    {
       "path": "earth_inventory.json",
-      "bytes": 7378
+      "bytes": 11769
+    },
+    {
+      "path": "earth_jarvis_reply.py",
+      "bytes": 7246
     },
     {
       "path": "earth_memory.json",
-      "bytes": 10119
+      "bytes": 2059
     },
     {
       "path": "earth_roster.json",
       "bytes": 646
     },
     {
-      "path": "owner_digest.json",
-      "bytes": 2033
+      "path": "earth_stack.sh",
+      "bytes": 1769
     },
     {
-      "path": "postman.log",
-      "bytes": 1588
+      "path": "owner_digest.json",
+      "bytes": 13303
     },
     {
       "path": "telegram_postman.py",
       "bytes": 2819
+    },
+    {
+      "path": "Bhairav/__init__.py",
+      "bytes": 553
+    },
+    {
+      "path": "Bhairav/approvals_log.json",
+      "bytes": 546
+    },
+    {
+      "path": "Bhairav/auto_registry.py",
+      "bytes": 1899
+    },
+    {
+      "path": "Bhairav/better_than_old_gate.py",
+      "bytes": 2295
+    },
+    {
+      "path": "Bhairav/bhairav_to_earth_report.json",
+      "bytes": 305
+    },
+    {
+      "path": "Bhairav/bridge.py",
+      "bytes": 2805
+    },
+    {
+      "path": "Bhairav/bus_events.json",
+      "bytes": 2233
+    },
+    {
+      "path": "Bhairav/feedback_from_bhairav.json",
+      "bytes": 198
+    },
+    {
+      "path": "Bhairav/folder_acl.json",
+      "bytes": 1281
+    },
+    {
+      "path": "Bhairav/guard_router.py",
+      "bytes": 9124
+    },
+    {
+      "path": "Bhairav/last_gate_report.json",
+      "bytes": 308
+    },
+    {
+      "path": "Bhairav/memory_alerts.json",
+      "bytes": 3
+    },
+    {
+      "path": "Bhairav/modules_registry.json",
+      "bytes": 348
+    },
+    {
+      "path": "Bhairav/muted_alerts.json",
+      "bytes": 3
+    },
+    {
+      "path": "Bhairav/outbox_from_bhrmaa.json",
+      "bytes": 450
+    },
+    {
+      "path": "Bhairav/outbox_from_brhmaa.json",
+      "bytes": 2905
+    },
+    {
+      "path": "Bhairav/outbox_from_earth.json",
+      "bytes": 360
+    },
+    {
+      "path": "Bhairav/proposal_reviewer.py",
+      "bytes": 5636
+    },
+    {
+      "path": "Bhairav/telegram_alert_queue.json",
+      "bytes": 180
     },
     {
       "path": "Bhutnath/cli.py",
@@ -87,15 +196,7 @@
     },
     {
       "path": "Bhutnath/models.json",
-      "bytes": 2850
-    },
-    {
-      "path": "Bhutnath/models.json.bak",
-      "bytes": 4426
-    },
-    {
-      "path": "Bhutnath/models.json.bak.live",
-      "bytes": 2171
+      "bytes": 3047
     },
     {
       "path": "Bhutnath/rating_manager.py",
@@ -110,64 +211,16 @@
       "bytes": 1411
     },
     {
-      "path": "Sunil_Owner/Active_Projects_and_Plans.json",
-      "bytes": 4479
-    },
-    {
-      "path": "Sunil_Owner/Daily_Routines_and_Workflows.json",
-      "bytes": 154
-    },
-    {
-      "path": "Sunil_Owner/Sunil_Soul_and_Mindset.json",
-      "bytes": 556
-    },
-    {
-      "path": "Sunil_Owner/Sunil_profile.json",
-      "bytes": 843
-    },
-    {
-      "path": "Sunil_Owner/Technical_and_Personal_Interests.json",
-      "bytes": 209
-    },
-    {
-      "path": "Sunil_Owner/Vision_and_Philosophy.json",
-      "bytes": 4820
-    },
-    {
-      "path": "Sunil_Owner/MH12RP6378/maintenance.json",
-      "bytes": 165
-    },
-    {
-      "path": "Sunil_Owner/Personal_items/sizes_and_items.json",
-      "bytes": 210
-    },
-    {
-      "path": "Sync_Vault/README_VAULT.md",
-      "bytes": 209
-    },
-    {
-      "path": "Sync_Vault/cloud_brain_worker.py",
-      "bytes": 6232
-    },
-    {
-      "path": "Sync_Vault/git_worker.py",
-      "bytes": 3226
-    },
-    {
-      "path": "Sync_Vault/restore_earth.py",
-      "bytes": 713
-    },
-    {
-      "path": "Sync_Vault/sync_guard.py",
-      "bytes": 3514
-    },
-    {
       "path": "Brhmaa/__init__.py",
       "bytes": 159
     },
     {
+      "path": "Brhmaa/app_blueprint_builder.py",
+      "bytes": 2512
+    },
+    {
       "path": "Brhmaa/approvals_queue.json",
-      "bytes": 205
+      "bytes": 238
     },
     {
       "path": "Brhmaa/brahma_core.py",
@@ -182,16 +235,8 @@
       "bytes": 2271
     },
     {
-      "path": "Brhmaa/coding_research_log.json",
-      "bytes": 19847
-    },
-    {
       "path": "Brhmaa/continuous_pipeline.py",
       "bytes": 6736
-    },
-    {
-      "path": "Brhmaa/continuous_pipeline.py.bak.1798016340",
-      "bytes": 6447
     },
     {
       "path": "Brhmaa/earth_scanner.py",
@@ -208,6 +253,10 @@
     {
       "path": "Brhmaa/pipeline_state.json",
       "bytes": 993
+    },
+    {
+      "path": "Brhmaa/proposal_builder.py",
+      "bytes": 7390
     },
     {
       "path": "Brhmaa/proposal_engine.py",
@@ -230,6 +279,30 @@
       "bytes": 10147
     },
     {
+      "path": "Brhmaa/candidates/build_owner_digest.py",
+      "bytes": 3936
+    },
+    {
+      "path": "Brhmaa/candidates/earth_digest_helper.py",
+      "bytes": 2130
+    },
+    {
+      "path": "Brhmaa/candidates/Bhairav/__init__.py",
+      "bytes": 607
+    },
+    {
+      "path": "Brhmaa/candidates/Bhairav/auto_registry.py",
+      "bytes": 2033
+    },
+    {
+      "path": "Brhmaa/candidates/Bhairav/bridge.py",
+      "bytes": 2939
+    },
+    {
+      "path": "Brhmaa/candidates/Bhairav/guard_router.py",
+      "bytes": 9124
+    },
+    {
       "path": "Brhmaa/proposals/Bhairav____init__.py.json",
       "bytes": 381
     },
@@ -250,20 +323,20 @@
       "bytes": 372
     },
     {
-      "path": "Brhmaa/candidates/Bhairav/__init__.py",
-      "bytes": 607
+      "path": "Brhmaa/proposals/build_owner_digest.py.research.json",
+      "bytes": 54
     },
     {
-      "path": "Brhmaa/candidates/Bhairav/auto_registry.py",
-      "bytes": 2033
+      "path": "Brhmaa/proposals/earth_digest_helper.py.research.json",
+      "bytes": 54
     },
     {
-      "path": "Brhmaa/candidates/Bhairav/bridge.py",
-      "bytes": 2939
+      "path": "Brhmaa/proposals/app_blueprints/chat_app_blueprint.json",
+      "bytes": 471
     },
     {
-      "path": "Brhmaa/candidates/Bhairav/guard_router.py",
-      "bytes": 9124
+      "path": "Brhmaa/proposals/app_blueprints/ride_hailing_blueprint.json",
+      "bytes": 501
     },
     {
       "path": "Praneel/__init__.py",
@@ -284,70 +357,6 @@
     {
       "path": "Praneel/web_researcher.py",
       "bytes": 688
-    },
-    {
-      "path": "Bhairav/__init__.py",
-      "bytes": 553
-    },
-    {
-      "path": "Bhairav/approvals_log.json",
-      "bytes": 546
-    },
-    {
-      "path": "Bhairav/auto_registry.py",
-      "bytes": 1899
-    },
-    {
-      "path": "Bhairav/better_than_old_gate.py",
-      "bytes": 2295
-    },
-    {
-      "path": "Bhairav/bridge.py",
-      "bytes": 2805
-    },
-    {
-      "path": "Bhairav/bus_events.json",
-      "bytes": 2020
-    },
-    {
-      "path": "Bhairav/decisions_log.json",
-      "bytes": 2427
-    },
-    {
-      "path": "Bhairav/folder_acl.json",
-      "bytes": 1281
-    },
-    {
-      "path": "Bhairav/guard_router.py",
-      "bytes": 9124
-    },
-    {
-      "path": "Bhairav/last_gate_report.json",
-      "bytes": 308
-    },
-    {
-      "path": "Bhairav/locked_files.json",
-      "bytes": 0
-    },
-    {
-      "path": "Bhairav/memory_alerts.json",
-      "bytes": 3
-    },
-    {
-      "path": "Bhairav/modules_registry.json",
-      "bytes": 348
-    },
-    {
-      "path": "Bhairav/muted_alerts.json",
-      "bytes": 3
-    },
-    {
-      "path": "Bhairav/outbox_from_bhrmaa.json",
-      "bytes": 450
-    },
-    {
-      "path": "Bhairav/outbox_from_brhmaa.json",
-      "bytes": 197
     },
     {
       "path": "Radar/digest.json",
@@ -380,6 +389,158 @@
     {
       "path": "Radar/watch_list.json",
       "bytes": 509
+    },
+    {
+      "path": "Sync_Vault/README_VAULT.md",
+      "bytes": 209
+    },
+    {
+      "path": "Sync_Vault/cloud_brain_worker.py",
+      "bytes": 10533
+    },
+    {
+      "path": "Sync_Vault/git_worker.py",
+      "bytes": 3226
+    },
+    {
+      "path": "Sync_Vault/restore_earth.py",
+      "bytes": 713
+    },
+    {
+      "path": "Sync_Vault/sync_guard.py",
+      "bytes": 3514
+    },
+    {
+      "path": "neon_backup/Earth_main.py.bak_20261226_122023",
+      "bytes": 18900
+    },
+    {
+      "path": "neon_backup/Earth_main.py.bak_jarvis_20261226_141043",
+      "bytes": 18957
+    },
+    {
+      "path": "neon_backup/guardian.log",
+      "bytes": 134
+    },
+    {
+      "path": "neon_backup/neondb_20261226_002918.dump",
+      "bytes": 5971
+    },
+    {
+      "path": "neon_backup/neondb_20261226_002918.sql",
+      "bytes": 14052
+    },
+    {
+      "path": "neon_backup/postman.log",
+      "bytes": 295
+    },
+    {
+      "path": "neon_backup/snapshot_payload.txt",
+      "bytes": 20940
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_103847/Active_Projects_and_Plans.json",
+      "bytes": 4479
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_103847/Daily_Routines_and_Workflows.json",
+      "bytes": 154
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_103847/Sunil_Soul_and_Mindset.json",
+      "bytes": 556
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_103847/Sunil_profile.json",
+      "bytes": 843
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_103847/Technical_and_Personal_Interests.json",
+      "bytes": 209
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_103847/Vision_and_Philosophy.json",
+      "bytes": 4820
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_103847/MH12RP6378/maintenance.json",
+      "bytes": 165
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_103847/Personal_items/sizes_and_items.json",
+      "bytes": 210
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_104100/Active_Projects_and_Plans.json",
+      "bytes": 4479
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_104100/Daily_Routines_and_Workflows.json",
+      "bytes": 154
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_104100/Sunil_Soul_and_Mindset.json",
+      "bytes": 556
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_104100/Sunil_profile.json",
+      "bytes": 843
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_104100/Technical_and_Personal_Interests.json",
+      "bytes": 209
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_104100/Vision_and_Philosophy.json",
+      "bytes": 4820
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_104100/MH12RP6378/maintenance.json",
+      "bytes": 165
+    },
+    {
+      "path": "neon_backup/Sunil_Owner_bak_20261226_104100/Personal_items/sizes_and_items.json",
+      "bytes": 210
+    },
+    {
+      "path": "neon_backup/proposal_approvals/build_owner_digest.py.20261226_071610.bak",
+      "bytes": 3546
+    },
+    {
+      "path": "neon_backup/proposal_approvals/earth_digest_helper.py.20261226_071001.bak",
+      "bytes": 1719
+    },
+    {
+      "path": "Sunil_Owner/Active_Projects_and_Plans.json",
+      "bytes": 4479
+    },
+    {
+      "path": "Sunil_Owner/Daily_Routines_and_Workflows.json",
+      "bytes": 154
+    },
+    {
+      "path": "Sunil_Owner/Sunil_Soul_and_Mindset.json",
+      "bytes": 556
+    },
+    {
+      "path": "Sunil_Owner/Sunil_profile.json",
+      "bytes": 843
+    },
+    {
+      "path": "Sunil_Owner/Technical_and_Personal_Interests.json",
+      "bytes": 209
+    },
+    {
+      "path": "Sunil_Owner/Vision_and_Philosophy.json",
+      "bytes": 4820
+    },
+    {
+      "path": "Sunil_Owner/MH12RP6378/maintenance.json",
+      "bytes": 165
+    },
+    {
+      "path": "Sunil_Owner/Personal_items/sizes_and_items.json",
+      "bytes": 210
     }
   ]
 }

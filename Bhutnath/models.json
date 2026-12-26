@@ -8,38 +8,13 @@
       {
         "provider": "gemini",
         "model": "gemini-flash-lite-latest",
-        "rating": 9.7,
+        "rating": 10.0,
         "fails": 0,
         "quarantined_until": 0,
-        "avg_ms": 2402
+        "avg_ms": 2213
       }
     ],
-    "coding": [
-      {
-        "provider": "gemini",
-        "model": "gemini-2.5-pro",
-        "rating": 5.0,
-        "fails": 0,
-        "quarantined_until": 0,
-        "avg_ms": 0
-      },
-      {
-        "provider": "gemini",
-        "model": "gemini-flash-latest",
-        "rating": 4.7,
-        "fails": 0,
-        "quarantined_until": 0,
-        "avg_ms": 0
-      },
-      {
-        "provider": "openrouter",
-        "model": "prime-intellect/intellect-4:free",
-        "rating": 4.5,
-        "fails": 0,
-        "quarantined_until": 0,
-        "avg_ms": 0
-      }
-    ],
+    "coding": [],
     "thinking": [
       {
         "provider": "gemini",
@@ -72,7 +47,7 @@
       "category": "chat",
       "provider": "gemini",
       "model": "gemini-flash-lite-latest",
-      "ts": 1798017568
+      "ts": 1798276030
     }
   },
   "dormant_models": [
@@ -112,6 +87,30 @@
       "since": 1797862426,
       "recheck_after": 1800454426,
       "reason": "openrouter/z-ai/glm-5.3:free: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "coding",
+      "provider": "gemini",
+      "model": "gemini-2.5-pro",
+      "since": 1798275903,
+      "recheck_after": 1800867903,
+      "reason": "gemini/gemini-2.5-pro: HTTP Error 404: Not Found"
+    },
+    {
+      "category": "coding",
+      "provider": "gemini",
+      "model": "gemini-flash-latest",
+      "since": 1798275913,
+      "recheck_after": 1800867913,
+      "reason": "gemini/gemini-flash-latest: The read operation timed out"
+    },
+    {
+      "category": "coding",
+      "provider": "openrouter",
+      "model": "prime-intellect/intellect-4:free",
+      "since": 1798275914,
+      "recheck_after": 1800867914,
+      "reason": "openrouter/prime-intellect/intellect-4:free: HTTP Error 429: Too Many Requests"
     }
   ],
   "recommended_better_providers": []
